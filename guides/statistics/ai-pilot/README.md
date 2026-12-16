@@ -1,13 +1,13 @@
 # AI Pilot Project snapshot
 
-Az [AI Pilot Project](https://github.com/users/fssrepository/projects/7) egy feladatot tartalmaz: [AIP-1](https://github.com/fssrepository/myscoutee-roadmap/issues/169). A [forrásrepo](https://github.com/fssrepository/ai-pilot) teljes története egyetlen, `[AIP-1]` jelölésű [commitban](https://github.com/fssrepository/ai-pilot/commit/1734b8373561b1a8a4d9d480349e48047ce1edc6) van. A korábbi öt commitot squash egyesítette, a végső fájltartalom azonos maradt.
+The [AI Pilot Project](https://github.com/users/fssrepository/projects/7) tracks one task, [AIP-1](https://github.com/fssrepository/myscoutee-roadmap/issues/169). The [source repository](https://github.com/fssrepository/ai-pilot) now has a single [commit](https://github.com/fssrepository/ai-pilot/commit/1734b8373561b1a8a4d9d480349e48047ce1edc6) tagged in its message with `[AIP-1]`. Squashing the five original commits preserved the final file contents.
 
-**55,517,627 token**, **3.297411 aktív óra**, **0.223150 újonnan allokált óra**, **449 egyedi válasz**, **$78.50 becsült Standard API-egyenérték**, `2026-10-27T18:56:15.654Z` mérési pontig. A párhuzamos MSC-122 idő korábbi allokációja megmarad. Ezek a feladatszámok átfednek a Codex-fiók összesített használatával; nem adhatók hozzá ahhoz.
+As of `2026-10-27T18:56:15.654Z`, the task accounted for **55,517,627 tokens**, **3.297411 active hours**, **0.223150 newly allocated hours** and **449 unique responses**. The estimated cost at Standard API rates was **$78.50**. Time that overlapped with MSC-122 remains allocated to that task. The Codex account totals already include this usage, so adding the task figures would double-count it.
 
-- [Feladatszöveg](task.md)
-- [Mérési napló](measurements.json)
-- [Módszer és korlátok](METHOD.md)
-- [GitHub Project pillanatkép](project.json)
-- [Commit-összevonás](commit-map.json)
+- [Task description](task.md)
+- [Measurement log](measurements.json)
+- [Method and limitations](METHOD.md)
+- [GitHub Project snapshot](project.json)
+- [Commit mapping](commit-map.json)
 
-Az eredeti kísérletekben rögzített ellenőrzési manifestek az akkori fájlútvonalakra hivatkoznak; történeti bizonyítékok. Az útvonal-átrendezés után a Markdown relatív hivatkozásai és a Python források szintaxisa ellenőrzött.
+The original verification manifests preserve the file paths used during the experiments as historical evidence. After the files moved, the checks covered relative Markdown links and Python syntax.
