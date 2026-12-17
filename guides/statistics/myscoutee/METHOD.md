@@ -123,3 +123,11 @@ Cutoff: `2026-10-26T15:05:40Z`. Reproduce with `measure-msc129.py`. **337,935,58
 Reproduce with `python3 guides/statistics/myscoutee/measure-msc130.py`. Fourteen retained root sessions cover the Elastic, Big Data, security, infrastructure, architecture and 2FA laboratories and their related standards, documentation and Git work through `2026-10-28T04:07:42Z`. Independent AI Pilot, e-kozig, earlier CI/CD and Kafka lookup sessions are excluded. Response IDs are deduplicated globally; active intervals are unioned, with prior task overlap subtracted. Tool and network waits count, idle gaps do not. Shared repository effort counts once. Later force-push, issue closure and roadmap accounting are outside the cutoff.
 
 **506,533,141 tokens**, **8.113536 active / allocated hours**, **4,624 unique responses**, **$136.26 estimated Standard API equivalent**. Cached input is inside input, reasoning inside output. This task measurement overlaps the account heatmap and must not be added to it. The account API supplied no independent ChatGPT conversation-token total.
+
+## MSC-131 and MSC-132
+
+MSC-131 covers 20 retained sessions through `2026-12-17T08:37:48.055Z`. Readiness incident through the 1.5.1 mobile, UI, CI, packaging and production work, including Android build 6 and the final Dating check. Excludes earlier dev setup, separate phone OS research and the unrelated final portfolio question.
+
+MSC-132 covers 1 retained session through `2026-12-17T11:38:02.938Z`. Server submodule design, environment preparation, KVM, Java profiles, build and credential changes, signed partial releases, Android build 7 and Git consolidation through the request for accounting. Excludes early language comparisons, subsequent network diagnosis and final accounting.
+
+The selections in `measurements.json` use the response IDs and interval union from `measure-msc119.py`. Each shared task counts once. The request windows determine attribution. The [17 December Standard short-context prices](https://developers.openai.com/api/docs/pricing) supply the GPT-6.3 Astra rates. Each record stores the rates per million tokens in input, cached input, output and 30-minute cache write order. Earlier valuations are unchanged.

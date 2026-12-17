@@ -17,8 +17,8 @@
     "title": "MyScoutee",
     "url": "https://github.com/users/fssrepository/projects/2",
     "public": true,
-    "shortDescription": "128 tracked / 128 measured · 44,072.1M tokens · 1,145.2h · $33,403.30 API equiv",
-    "readme": "# MyScoutee\n\n128 tracked tasks; all 128 measured. **44,072,108,807 tokens**, **1,145.158 allocated h**, **$33,403.30 Standard API equivalent**.\n\n[MSC-130](https://github.com/fssrepository/myscoutee-roadmap/issues/170) is **Done**: technology laboratories, 2FA and identity sandbox, security/architecture guides, and consolidated source commits.\n\n**506,533,141 tokens**, **8.113536 active / 8.113536 allocated hours**, **4,624 unique responses**, **$136.26 estimated Standard API equivalent**, through `2026-10-28T04:07:42Z`.\n\n[Ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee) · [Heatmap](https://github.com/fssrepository/myscoutee-roadmap#ai-activity). Shared work counts once; task and account totals overlap.\n"
+    "shortDescription": "131 tracked / 130 measured · 44,916.4M tokens · 1,170.4h · $33,696.34 API equiv",
+    "readme": "# MyScoutee\n\n131 tracked tasks, 130 measured. **44,916,434,318 tokens**, **1,170.422 allocated h**, **$33,696.34 estimated Standard API equivalent**.\n\n[MSC-131](https://github.com/fssrepository/myscoutee-roadmap/issues/171) (1.5.1) and [MSC-132](https://github.com/fssrepository/myscoutee-roadmap/issues/172) (1.5.2) are **Done**. The Java baseline includes the server submodules, three startup profiles, KVM builds and signed partial updates. [MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173) (1.6.0) is **Todo** for Go and Rust.\n\nBoth boards share the same usage records. The [MyScoutee ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee) counts each task once. The [account heatmap](https://github.com/fssrepository/myscoutee-roadmap#ai-activity) overlaps these totals."
   },
   "fields": [
     {
@@ -3589,6 +3589,78 @@
         "Models": "gpt-6-sol",
         "Reasoning": "high",
         "Evidence": "Done: 2FA, Elastic, Big Data, infrastructure and security laboratories, architecture guides, and related CI/nginx updates; 14 retained Codex sessions, 506,533,141 tokens / 8.113536 h through 2026-10-28T04:07:42Z. Account heatmap is separate."
+      }
+    },
+    {
+      "task_id": "MSC-131",
+      "title": "MSC-131: MyScoutee 1.5.1 stability, Dating Lite and Advanced, mobile updates and push delivery",
+      "body": "## MyScoutee 1.5.1 stability baseline\n\nKeep the existing 1.5.1 release line and consolidate MSC-131 into one commit per affected repository. The original issue concerned false offline states during startup and reconnect. Keep the last confirmed readiness while a fresh status request is pending. Show an outage only when the backend status confirms one. Update the frontend revision pinned by the backend.\n\n## Dating interface\n\n- Start new members, demo profiles and previously unconfigured accounts in Lite. Store the choice per profile. Keep Community, Work, administrator and operator navigation intact. Preserve support access for blocked members.\n- Put the Lite / Advanced switch under the name and city in the avatar header. Use blue for Lite and purple for Advanced. Animate the position and color together for 180 ms and respect reduced motion. Lite keeps the header actions and hides the group selector and menu sections. Advanced restores the full navigation, including group switching.\n- Keep Filters on Home. Show Chat as an independent action in the Ratings position. Preferences and Ratings remain available in Advanced. Place Contacts immediately after Chat. Keep both reachable when discovery is paused. Show pending requests on Contacts, including realtime changes.\n- Open event conversations directly in Lite. Hide the list selectors, toolbar and View Event shortcut. The composer keeps photo, voice and poll actions. Advanced restores event and asset sharing.\n- Adapt the guide to the controls currently available. Keep the red Advanced count visible in both positions while nonzero. Leave event chats on Chat and pending requests on Contacts. Exclude both from the Advanced total. Count events only once, including invitations and hosting.\n\n## Profile API and data\n\nRead the preference and grouped counts in the existing avatar/profile response. Reuse the realtime counter stream. The API computes the Advanced total from the profile and account snapshots. The UI retains the existing session-only indicators. Save only the changed preference via `PATCH /api/auth/me/profile`. Roll back the optimistic view on failure. Reject unsupported modes and unauthorized edits.\n\nThe signed backend data archive includes migration 026. The template supplies migration 020 as a signed file for its own ordered migration runner. Both populate missing or null values and preserve explicit choices on retry. The template retains its own navigation and image identities. Keep the English, Hungarian, German and Spanish guide text in sync with MongoDB.\n\n## Mobile delivery\n\nAndroid, AppGallery and iPhone use the same pinned web source. Keep Google Firebase messaging available alongside Huawei Push Kit. Route device tokens to the correct provider. Apple notifications use Firebase with APNs configuration. Retain the native camera, microphone, location and sign-in bridges.\n\nThe Android app checks the available build on existing API responses. An older supported build can post a quiet local notification that opens the distribution page. Publish and verify the signed direct APK before advertising build 5. Keep the test phone on the signed dev flavor.\n\n### Android build 5\n\nThe Lite profile editor hides Calendar and Affiliate and skips their guide steps. Advanced keeps both shortcuts. All four visibility choices remain available. The Home guide follows Filters, Chat and Contacts. The existing profile response and realtime updates supply the badges without a separate API request.\n\nThe avatar menu uses the same bordered Close button as the popups. Its pressed state starts on touch and keeps the existing close timing. Verified the button order on Android and checked the shared press and release styles in the application and template. The signed dev and prod APKs bundle the same frontend revision.\n\n### Android build 4\n\nOpening Settings from the short Lite drawer could hide its first rows above the screen. Once the drawer finishes sliding in, it now releases the CSS transform so the nested menu is positioned against the viewport. The same change applies to the template. The fix was checked on an Android phone and at three viewport sizes in Lite, Advanced and the template.\n\n## Release and verification\n\n- Verify profile defaults, persistence, failed saves, counter grouping, chat filtering, guide visibility, workspace transitions and migration retries.\n- Publish the main and template API and web images through GitHub Actions with the GHCR publishing credential. Verify image digests, frontend revisions, signatures and archive checksums.\n- Keep the 1.5.0 full installer. Use the signed partial installer, data archive and a complete backup for the live update. Verify the migration receipts, health, mobile build header and preservation of unaffected services.\n- Keep provider credentials outside source control. AppGallery and App Store distribution and device-specific push verification remain separate from the direct Android APK.\n\n[Backend](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.5.1) · [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.5.1) · [Mobile](https://github.com/fssrepository/myscoutee-mobile/releases/tag/v1.5.1)\n\n## Final 1.5.1 delivery\n\nAndroid build 6 included Lite Contacts, mobile menu fixes and editable pair recommendations. The main and template releases used signed partial updates. The full installer stayed at 1.5.0.\n\n## Measured effort\n\n**695,594,262 tokens** across 20 retained Codex sessions and 6,634 unique responses through `2026-12-17T08:37:48.055Z`. Active and allocated time both total **22.347401 hours** after merging overlapping intervals. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$214.63**. The two boards share this measurement and count it once.\n\nReadiness incident through the 1.5.1 mobile, UI, CI, packaging and production work, including Android build 6 and the final Dating check. Excludes earlier dev setup, separate phone OS research and the unrelated final portfolio question.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 171,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/171",
+        "node_id": "I_kwDOU1_9-s8AAAABoCWvvw"
+      },
+      "values": {
+        "Task ID": "MSC-131",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-12",
+        "Finished": "2026-12-17",
+        "Tokens M": 695.594262,
+        "API equiv USD": 214.63,
+        "Active h": 22.347401,
+        "Allocated h": 22.347401,
+        "Models": "gpt-6-luna, gpt-6.3-astra",
+        "Reasoning": "high, xhigh",
+        "Evidence": "1.5.1 shipped Dating Lite and Advanced, editable pair recommendations, the main and template partial updates and Android build 6. 695,594,262 tokens through 2026-12-17T08:37:48.055Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-132",
+      "title": "MSC-132 — MyScoutee 1.5.2 Java server layout, language selection and reproducible KVM builds",
+      "body": "## MyScoutee 1.5.2\n\nPrepare the Java baseline in MyScoutee and MyScoutee Template for the later Go and Rust implementations in #173.\n\n- [x] Rebuild the backend and template CI guests from Git with the shared 1.5.2 Terraform package. Verify the cloud-init schema, K3s readiness and an unchanged second plan. Remove the trial guests.\n- [x] Move Java to `server/app/java`, the shared library to `server/java` in MyScoutee Base and private configuration to `server/secrets`. Use the `myscoutee-server` Git submodule for MyScoutee.\n- [x] Expose `SERVER_LANGUAGE=java` for dev, E2E and release builds in both products. Reject unavailable implementations.\n- [x] Align the Docker image, Compose service, build tooling, CI and packaging with the new layout.\n- [x] Verify both Java development stacks and the local microservice deployments using each product's own images and settings.\n- [x] Verify and synchronize local package and Projects access without storing credentials in Git.\n\n## 1.5.2 release evidence\n\n- [Backend partial release](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.5.2) and [template partial release](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.5.2). Both use the signed client and pinned server and nginx images. Each passed a local startup with the previous Compose service name.\n- Netcup retained Debian 1.5.0. All nine containers passed health checks, seven remained unchanged and the public verification passed 14 checks on retry.\n- [Android build 7](https://github.com/fssrepository/myscoutee-mobile/releases/tag/v1.5.2) updated the existing installation. The public API advertises build 7 to an older APK.\n- [Release workflow run](https://github.com/fssrepository/myscoutee-template/actions/runs/50041313872) verified GHCR publishing through the read-only credential helper.\n\n## Measured effort\n\n**148,731,249 tokens** across 1 retained Codex session and 941 unique responses through `2026-12-17T11:38:02.938Z`. Active and allocated time both total **2.916794 hours** after merging overlapping intervals. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$78.41**. The two boards share this measurement and count it once.\n\nServer submodule design, environment preparation, KVM, Java profiles, build and credential changes, signed partial releases, Android build 7 and Git consolidation through the request for accounting. Excludes early language comparisons, subsequent network diagnosis and final accounting.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 172,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/172",
+        "node_id": "I_kwDOU1_9-s8AAAABpaMEdA"
+      },
+      "values": {
+        "Task ID": "MSC-132",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-16",
+        "Finished": "2026-12-17",
+        "Tokens M": 148.731249,
+        "API equiv USD": 78.41,
+        "Active h": 2.916794,
+        "Allocated h": 2.916794,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "1.5.2 shipped the Java submodules and language selector. Both KVM builds and all three profiles passed. Netcup passed 14 checks and Android build 7 was installed. 148,731,249 tokens through 2026-12-17T11:38:02.938Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-133",
+      "title": "MSC-133 — MyScoutee 1.6.0 Go and Rust server implementations",
+      "body": "Start after the Java baseline in #172 is stable.\n\n- [ ] Implement Go and Rust in parallel across MyScoutee and MyScoutee Template, keeping shared code in the language-specific MyScoutee Base libraries.\n- [ ] Enable `go` and `rust` through the `SERVER_LANGUAGE` setting delivered in 1.5.2.\n- [ ] Keep the existing monolith and microservice behavior. Each selected implementation should run directly.\n- [ ] Check core contracts with focused language-specific tests and reuse the product end-to-end suites.\n- [ ] Compare response time, throughput and memory against the Java baseline with matching data, loads and deployment limits.",
+      "state": "OPEN",
+      "state_reason": null,
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 173,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/173",
+        "node_id": "I_kwDOU1_9-s8AAAABpanPvA"
+      },
+      "values": {
+        "Task ID": "MSC-133",
+        "Status": "Todo",
+        "Workstream": "Product"
       }
     }
   ]

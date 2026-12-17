@@ -42,6 +42,16 @@ Measured through `2026-10-27T18:56:15.654Z`: **55,517,627 tokens**, **3.297411 a
 
 Full task: **14,834,641 tokens**, **0.823521 active / 0.798249 allocated h**, **$21.07 estimated Standard API equivalent**, **gpt-6-astra / high**, through `2026-10-25T16:43:58.451Z`. The previous 18-minute figure covered only the continuation. [Complete task and Project snapshot](guides/statistics/math/README.md).
 
+## MyScoutee 1.5.2
+
+[MSC-132](https://github.com/fssrepository/myscoutee-roadmap/issues/172) establishes the Java baseline for MyScoutee and MyScoutee Template. Both applications pin their server repositories at `server/app`, build Java from `server/app/java` and default to `SERVER_LANGUAGE=java`. The shared Java libraries live in `myscoutee-base/server/java`. Both projects passed dev, E2E and local production startup checks and their KVM workload checks.
+
+The signed [backend](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.5.2) and [template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.5.2) partial updates ship the server and nginx images for existing 1.5.0 installations. They retain the installed Compose service name. New installations built from the 1.5.2 source use `server:8080`. [Android build 7](https://github.com/fssrepository/myscoutee-mobile/releases/tag/v1.5.2) includes the matching frontend.
+
+## MyScoutee 1.6.0 planned
+
+[MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173) will add Go and Rust implementations for both products and their shared libraries once the 1.5.2 Java baseline is stable.
+
 ## MyScoutee 1.5.1
 
 [MSC-131](https://github.com/fssrepository/myscoutee-roadmap/issues/171) covers connection readiness, Dating navigation and mobile delivery. Dating starts in Lite for new and existing members without a saved choice. The profile switch restores the full Advanced menu and shows its unread count in either mode. The same profile request supplies the preference and counters.
@@ -60,7 +70,7 @@ Measured across **14 retained Codex sessions** through `2026-10-28T04:07:42Z`: *
 
 **337,935,588 tokens**, **15.062277 active / 15.062277 allocated hours**, **2,774 unique responses**, **$426.03 frozen Standard API equivalent**, through `2026-10-26T15:05:40Z`. Five retained sessions; shared effort counted once.
 
-128 tracked tasks; all 128 measured. **44,072,108,807 tokens**, **1,145.158 allocated h**, **$33,403.30 Standard API equivalent**. [Ledger and method](guides/statistics/myscoutee/README.md).
+131 tracked tasks, 130 measured. **44,916,434,318 tokens**, **1,170.422 allocated h**, **$33,696.34 estimated Standard API equivalent**. [Ledger and method](guides/statistics/myscoutee/README.md).
 
 ## Previous product delivery
 
@@ -85,3 +95,20 @@ MSC-125 measured period: **20 October 2026, 08:41:34.758–22:53:55.173 UTC**. *
 Release `v1.5.0` provides a source archive and SHA-256 checksum through GitHub
 Releases. The archive is built directly from the version tag. This repository
 contains roadmap documents and reconstruction tooling, with no runtime image.
+
+## Local GitHub access
+
+Run `./github-access --check` to compare Docker, Gradle, npm and Projects and
+check the account and scopes with GitHub. Run `./github-access` to rotate the
+shared classic token at a hidden prompt. If the Docker login has already been
+updated, `./github-access --from-docker` synchronizes the remaining stores.
+Keep the token out of command arguments, chat and Git.
+
+The command verifies the `fssrepository` account, the MyScoutee board and the
+existing `project`, `write:packages` and `delete:packages` scopes before saving.
+It updates only the inline `ghcr.io` login in `~/.docker/config.json`, the
+`gpr.key` line in `~/.gradle/gradle.properties`, the GitHub Packages entry in
+`~/.npmrc` and the private Projects credential under `.local/private/projects/`.
+The Git credential store is independent. A failed write triggers rollback.
+After a machine interruption, run the check again. Containers with a bind mount
+of a single credential file may need recreation to pick up the replacement.
