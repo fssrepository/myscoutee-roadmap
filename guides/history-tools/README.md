@@ -10,6 +10,12 @@ rewrite history, push changes, or mutate GitHub Projects and issues. Review and
 adapt a selected script and its inputs before executing it; do not run every
 script in directory order or import scripts just to inspect them.
 
+## Renewing shared GitHub access
+
+Run [the shared access command](../../README.md#local-github-access) when the
+classic access token changes. This updates the same private file that
+`reconstruction/github_api.py` reads for Projects.
+
 ## Contents
 
 | Folder | Purpose |
