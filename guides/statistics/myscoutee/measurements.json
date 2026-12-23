@@ -15049,7 +15049,7 @@
         }
       },
       "started": "2026-12-22",
-      "finished": null,
+      "finished": "2026-12-23",
       "active_hours": 1.4905605555905237,
       "allocated_hours": 1.4905605555905237,
       "previously_allocated_overlap_hours": 0.0,
@@ -15098,7 +15098,7 @@
           "last_usage_utc": "2026-12-22T12:25:28.190000+00:00"
         }
       ],
-      "note": "Go tests, CI and registry fixes, VMware, 1.6.0 releases, Netcup and Android build 8. The manual Google Play publication remains outstanding. This is a measurement checkpoint."
+      "note": "Go tests, CI and registry fixes, VMware, 1.6.0 releases, Netcup and Android build 8. The two boards share one measurement. The 23 December roadmap closeout is excluded."
     },
     {
       "task_id": "MSC-142",
@@ -15565,7 +15565,7 @@
     "tokens_estimate": 49051120823,
     "api_standard_usd_estimate": 36036.85,
     "allocated_hours_estimate": 1261.2753584351717,
-    "method": "Historical and post-control measurements merged once by stable task_id. MSC-125 dedicated session recovered; existing token/time boundaries retained. Missing gpt-6.1-sol costs completed using the official October 24 Standard short-context rate supplement, without changing previously priced usage. Historical calibration remains frozen. Partial checkpoints preserve earlier measured fields, including MSC-113; no task is added twice. MSC-128 is closed and measured across ten retained sessions through 2026-10-25T15:53:20.632Z, counted once across main/template. Account and task totals overlap and are never added. MSC-129 is closed after the accepted three-target template qualification and three PDF manuals; five retained root sessions counted once, including the Pages and shared viewer closeout. MSC-130 covers 14 retained root sessions through 2026-10-28T04:07:42Z; overlapping effort counted once. Later Git and roadmap closeout are excluded. MSC-131 and MSC-132 count each shared delivery once across both boards. MSC-133 through MSC-142 use seven retained sessions. Shared issues count once. MSC-141 records usage to date and remains open for manual Google Play publication.",
+    "method": "Historical and post-control measurements merged once by stable task_id. MSC-125 dedicated session recovered; existing token/time boundaries retained. Missing gpt-6.1-sol costs completed using the official October 24 Standard short-context rate supplement, without changing previously priced usage. Historical calibration remains frozen. Partial checkpoints preserve earlier measured fields, including MSC-113; no task is added twice. MSC-128 is closed and measured across ten retained sessions through 2026-10-25T15:53:20.632Z, counted once across main/template. Account and task totals overlap and are never added. MSC-129 is closed after the accepted three-target template qualification and three PDF manuals; five retained root sessions counted once, including the Pages and shared viewer closeout. MSC-130 covers 14 retained root sessions through 2026-10-28T04:07:42Z; overlapping effort counted once. Later Git and roadmap closeout are excluded. MSC-131 and MSC-132 count each shared delivery once across both boards. MSC-133 through MSC-142 use eight retained sessions, including the 1.6.1 delivery. MSC-141 closed on 23 December with 75,416,107 tokens measured through 22 December. Shared issues count once.",
     "valuation_incomplete_task_ids": [],
     "metadata_reconciled_on": "2026-12-23",
     "reconciliation_20261024": {

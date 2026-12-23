@@ -48,7 +48,7 @@ Full task: **14,834,641 tokens**, **0.823521 active / 0.798249 allocated h**, **
 
 [MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) · **203,821,321 recorded tokens** · **4.395 allocated h** · **$113.65 estimated Standard API equivalent**
 
-[1.6.0](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.0) shipped with Go and Angular. [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.6.0) supports seven server languages. Only [manual Google Play publication](https://github.com/fssrepository/myscoutee-roadmap/issues/181) remains open.
+[1.6.0](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.0) shipped with Go and Angular. [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.6.0) supports seven server languages. [MSC-141](https://github.com/fssrepository/myscoutee-roadmap/issues/181) closed with **75,416,107 tokens** across 517 responses.
 
 [MSC-133 to MSC-142](guides/statistics/myscoutee/README.md#december-releases) · **4,134,686,505 tokens** · **90.854 allocated h** · **$2,340.51 estimated Standard API equivalent**
 

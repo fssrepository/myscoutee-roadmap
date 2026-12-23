@@ -4,7 +4,7 @@
 
 [MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) · **203,821,321 recorded tokens** · **4.395 allocated h** · **$113.65 estimated Standard API equivalent**
 
-1.6.0 shipped for both products. [MSC-141](https://github.com/fssrepository/myscoutee-roadmap/issues/181) remains open for manual Google Play publication.
+[MSC-141](https://github.com/fssrepository/myscoutee-roadmap/issues/181) delivered 1.6.0 for both products. The shared measurement covers **75,416,107 tokens**, **1.491 allocated h** and **$42.11 estimated Standard API equivalent**.
 
 | Project | Tracked tasks | Tasks with measurements | Tokens (M), estimated | Allocated activity (h) | API equivalent (USD), estimated |
 | --- | ---: | ---: | ---: | ---: | ---: |

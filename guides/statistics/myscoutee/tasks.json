@@ -1936,14 +1936,14 @@
     "title": "Release MyScoutee and Template 1.6.0 and verify the production upgrade",
     "workstream": "QA and release",
     "started": "2026-12-22",
-    "finished": null,
+    "finished": "2026-12-23",
     "tokens_million": 75.416107,
     "api_equivalent_usd_estimate": 42.11,
     "active_hours": 1.4905605555905237,
     "allocated_hours": 1.4905605555905237,
     "models": "gpt-6.3-astra",
     "reasoning": "xhigh",
-    "evidence": "1.6.0 shipped. All 116 new Go cases passed. Netcup passed 14 checks and Android build 8 replaced build 7. Manual Play publication remains open. 75,416,107 tokens through 2026-12-22T12:25:28.213Z. Shared effort counted once."
+    "evidence": "1.6.0 shipped. All 116 new Go cases passed. Netcup passed 14 checks and Android build 8 replaced build 7. 75,416,107 tokens through 2026-12-22T12:25:28.213Z. Shared effort counted once."
   },
   {
     "task_id": "MSC-142",

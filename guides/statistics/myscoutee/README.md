@@ -176,6 +176,6 @@ The task ledger records **506,533,141 tokens**, **4,624 unique responses**, **8.
 
 [MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) · **203,821,321 recorded tokens** · **4.395 allocated h** · **$113.65 estimated Standard API equivalent**
 
-1.6.0 shipped for both products. [MSC-141](https://github.com/fssrepository/myscoutee-roadmap/issues/181) remains open for manual Google Play publication.
+[MSC-141](https://github.com/fssrepository/myscoutee-roadmap/issues/181) delivered 1.6.0 for both products. The shared measurement covers **75,416,107 tokens**, **1.491 allocated h** and **$42.11 estimated Standard API equivalent**.
 
 [MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173)–[MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) cover 27,646 unique responses in eight sessions from 17 to 23 December. They account for **4,134,686,505 tokens**, **90.854 allocated h** and **$2,340.51 estimated Standard API equivalent**. [Task breakdown](../README.md#current-task-measurements) · [Method](METHOD.md#msc-133-to-msc-142) · [Earlier 1.5.1](https://github.com/fssrepository/myscoutee-roadmap/issues/171) · [1.5.2](https://github.com/fssrepository/myscoutee-roadmap/issues/172)

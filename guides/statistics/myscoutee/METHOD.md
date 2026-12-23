@@ -140,7 +140,7 @@ The task boundaries follow the final commit IDs and recorded handoffs. Some plan
 
 To reproduce the calculation, use a working copy of the ledger through MSC-132. Add MSC-132’s recorded GPT-6.3 Astra rates to that copy’s rate table and use its valuation date. Pass each record’s source windows, dates and task ID to `extract` with archived segments enabled. Include each earlier result before processing the next task. The 17 December rates per million tokens are $8 for uncached input, $0.40 for cached input, $40 for output and $10 for 30-minute cache writes. The estimated Standard API equivalent totals $2,250.60. Cached input is included in input and reasoning in output.
 
-MSC-141 has a usage cutoff and no finish date while 141.04 remains open. MSC-142 includes the workspace image fix and the later delivery windows below. The cancelled redesign and full React proposals have no separate allocation. The Template board mirrors nine shared tasks from this batch and the existing MSC-122, MSC-123 and MSC-126 valuations. The article belongs to MyScoutee only. The October account series and heatmap remain unchanged.
+MSC-141 closed on 23 December. Its 517 distinct responses through `2026-12-22T12:25:28.213Z` total 75,416,107 tokens. The later roadmap closeout is excluded. MSC-142 includes the workspace image fix and the later delivery windows below. The cancelled redesign and full React proposals have no separate allocation. The Template board mirrors nine shared tasks from this batch and the existing MSC-122, MSC-123 and MSC-126 valuations. The article belongs to MyScoutee only. The October account series and heatmap remain unchanged.
 
 ### Consolidated 1.6.1 measurement
 

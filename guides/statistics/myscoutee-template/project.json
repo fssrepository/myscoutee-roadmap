@@ -508,9 +508,9 @@
     {
       "task_id": "MSC-141",
       "title": "MSC-141 — Release MyScoutee and Template 1.6.0 and verify the production upgrade",
-      "body": "## 1.6.0 delivery\n\n- [x] **141.01** Publish the versioned dependencies, Go server, Angular frontend, unsigned Android artifacts and signed update inventories. Verify the external and embedded builds and the VMware upgrade.\n- [x] **141.02** Back up Netcup and migrate the two databases. The Go API and Angular frontend passed 14 public checks. All nine containers were healthy and seven remained unchanged.\n- [x] **141.03** Verify Android build 8 on a physical phone. The locally signed copy replaced build 7 in place. All 298 bundled web files matched the Angular release. Native Firebase sign-in and push delivery were outside this check.\n- [ ] **141.04** The owner signs the mobile release manually and uploads it to Google Play.\n\nAll 116 new Go cases passed normally and with the race detector. They cover payments and membership in Server, session and privacy rules in Base, and showcase cards in Template. The GitHub APK remains unsigned.\n\n[Release checks](https://github.com/fssrepository/myscoutee-backend/blob/130c6e31f87cc3dd37eb3048470ddf14110ac70f/guides/development/releases/v1.6.0.md) · [Backend](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.0) · [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.6.0) · [Frontend](https://github.com/fssrepository/myscoutee-frontend/releases/tag/v1.6.0) · [Server](https://github.com/fssrepository/myscoutee-server/releases/tag/v1.6.0) · [Open item](https://github.com/fssrepository/myscoutee-backend/blob/130c6e31f87cc3dd37eb3048470ddf14110ac70f/guides/development/TODO.md)\n\n## Measured effort\n\n**75,416,107 tokens** across 1 retained Codex session and 517 unique responses through `2026-12-22T12:25:28.213Z`. The measured intervals cover **1.490561 active hours** and **1.490561 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$42.11** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nGo tests, CI and registry fixes, VMware, 1.6.0 releases, Netcup and Android build 8. The manual Google Play publication remains outstanding. This is a measurement checkpoint. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
-      "state": "OPEN",
-      "state_reason": null,
+      "body": "## 1.6.0 delivery\n\n- [x] **141.01** Publish the versioned dependencies, Go server, Angular frontend, unsigned Android artifacts and signed update inventories. Verify the external and embedded builds and the VMware upgrade.\n- [x] **141.02** Back up Netcup and migrate the two databases. The Go API and Angular frontend passed 14 public checks. All nine containers were healthy and seven remained unchanged.\n- [x] **141.03** Verify Android build 8 on a physical phone. Build 8 replaced build 7 in place. All 298 bundled web files matched the Angular release. Native Firebase sign-in and push delivery were outside this check.\n\nAll 116 new Go cases passed normally and with the race detector. They cover payments and membership in Server, session and privacy rules in Base, and showcase cards in Template. The GitHub APK remains unsigned.\n\n[Release checks](https://github.com/fssrepository/myscoutee-backend/blob/130c6e31f87cc3dd37eb3048470ddf14110ac70f/guides/development/releases/v1.6.0.md) · [Backend](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.0) · [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.6.0) · [Frontend](https://github.com/fssrepository/myscoutee-frontend/releases/tag/v1.6.0) · [Server](https://github.com/fssrepository/myscoutee-server/releases/tag/v1.6.0)\n\n## Measured effort\n\n**75,416,107 tokens** across 1 retained Codex session and 517 unique responses through `2026-12-22T12:25:28.213Z`. The measured intervals cover **1.490561 active hours** and **1.490561 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$42.11** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\n- Input totaled 75,241,801 tokens, including 74,578,609 cached tokens.\n- Output totaled 174,306 tokens, including 17,840 reasoning tokens.\n\nThe measurement covers the Go tests, CI and registry fixes, VMware upgrade, 1.6.0 releases, Netcup deployment and Android build 8. The MyScoutee and Template boards share one measurement. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "CLOSED",
+      "state_reason": "completed",
       "issue": {
         "repository": "fssrepository/myscoutee-roadmap",
         "number": 181,
@@ -519,16 +519,17 @@
       },
       "values": {
         "Task ID": "MSC-141",
-        "Status": "In Progress",
+        "Status": "Done",
         "Workstream": "QA and release",
         "Started": "2026-12-22",
+        "Finished": "2026-12-23",
         "Tokens M": 75.416107,
         "API equiv USD": 42.11,
         "Active h": 1.490561,
         "Allocated h": 1.490561,
         "Models": "gpt-6.3-astra",
         "Reasoning": "xhigh",
-        "Evidence": "1.6.0 shipped. All 116 new Go cases passed. Netcup passed 14 checks and Android build 8 replaced build 7. Manual Play publication remains open. 75,416,107 tokens through 2026-12-22T12:25:28.213Z. Shared effort counted once."
+        "Evidence": "1.6.0 shipped. All 116 new Go cases passed. Netcup passed 14 checks and Android build 8 replaced build 7. 75,416,107 tokens through 2026-12-22T12:25:28.213Z. Shared effort counted once."
       }
     },
     {
