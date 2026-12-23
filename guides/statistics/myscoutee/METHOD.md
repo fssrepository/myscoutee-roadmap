@@ -131,3 +131,24 @@ MSC-131 covers 20 retained sessions through `2026-12-17T08:37:48.055Z`. Readines
 MSC-132 covers 1 retained session through `2026-12-17T11:38:02.938Z`. Server submodule design, environment preparation, KVM, Java profiles, build and credential changes, signed partial releases, Android build 7 and Git consolidation through the request for accounting. Excludes early language comparisons, subsequent network diagnosis and final accounting.
 
 The selections in `measurements.json` use the response IDs and interval union from `measure-msc119.py`. Each shared task counts once. The request windows determine attribution. The [17 December Standard short-context prices](https://developers.openai.com/api/docs/pricing) supply the GPT-6.3 Astra rates. Each record stores the rates per million tokens in input, cached input, output and 30-minute cache write order. Earlier valuations are unchanged.
+
+## MSC-133 to MSC-142
+
+Seven archived root sessions cover 17–22 December 2026 through `2026-12-22T13:23:39.086Z`. The existing [extractor](measure-msc119.py) counted 26,550 distinct responses and 3,976,099,706 tokens. A second pass matched every selected response to exactly one task. The isolated credit-balance lookup, earlier MSC-132 closeout and this retrospective update are excluded.
+
+The task boundaries follow the final commit IDs and recorded handoffs. Some planning and checks crossed a handoff, so individual task shares are estimates. The ledger records each UTC window and the digest of its source. Failed attempts and reversions count. The time calculation merges recorded turn intervals, including waits within a turn, and excludes gaps between turns. MSC-133 includes an overnight interval of about 3 hours 40 minutes between responses within one turn. Across tasks, 87.631992 active hours become 87.365975 allocated hours after subtracting overlaps in task number order. These figures measure elapsed Codex activity.
+
+To reproduce the calculation, use a working copy of the ledger through MSC-132. Add MSC-132’s recorded GPT-6.3 Astra rates to that copy’s rate table and use its valuation date. Pass each record’s source windows, dates and task ID to `extract` with archived segments enabled. Include each earlier result before processing the next task. The 17 December rates per million tokens are $8 for uncached input, $0.40 for cached input, $40 for output and $10 for 30-minute cache writes. The estimated Standard API equivalent totals $2,250.60. Cached input is included in input and reasoning in output.
+
+MSC-141 has a usage cutoff and no finish date while 141.04 remains open. MSC-142 includes the workspace image fix and the later delivery windows below. The cancelled redesign and full React proposals have no separate allocation. The Template board mirrors nine shared tasks from this batch and the existing MSC-122, MSC-123 and MSC-126 valuations. The article belongs to MyScoutee only. The October account series and heatmap remain unchanged.
+
+### Consolidated 1.6.1 measurement
+
+One additional archived session extends MSC-142 to 23 December at
+`2026-12-23T04:40:50.009Z`. Its three non-overlapping selections add 1,096
+responses and 158,586,799 tokens. Keep all original UTC windows and source
+digests. Sum the recorded estimates at their original precision to preserve the
+project totals. The combined task covers 1,397 responses, 203,821,321 tokens,
+4.394845 allocated hours and $113.65 estimated Standard API equivalent.
+The combined batch from MSC-133 through MSC-142 has 27,646 responses and
+4,134,686,505 tokens. Later work is outside this measurement.

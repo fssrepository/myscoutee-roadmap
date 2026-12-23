@@ -13,20 +13,20 @@ Project boards, delivery history and AI usage across the portfolio.
 
 ## AI activity
 
-Measured period: **4 February – 27 October 2026** (latest returned daily bucket; October 28 is not yet reported).
+The heatmap covers **4 February – 27 October 2026**. The [task ledger](guides/statistics/README.md) includes the December work separately.
 
 | Measurement | Tokens |
 | --- | ---: |
-| Current Codex account — lifetime usage | **46.615 billion** (46,614,991,795) |
+| Codex account — lifetime usage at the October checkpoint | **46.615 billion** (46,614,991,795) |
 | Heatmap — combined recorded daily usage across three accounts | **48.862 billion** (48,861,563,996) |
 
-**B means billion (1,000,000,000 tokens); M means million.** Both totals include cached input. The heatmap combines the current account's retained daily records with historical records from two other accounts. It preserves the September baseline; the current account reading includes a later September correction. The two totals overlap; they are separate measurements and must not be added together or to project/task totals. The October 28 account check revised October 26 and added October 27; no October 28 daily bucket was returned. The latest account reading is separate from the task measurement below.
-
-The available report measures Codex account usage. A separate ChatGPT conversation-token total is unavailable and has not been added. Other-account history remains included with its original coverage.
+Both figures include cached input. The account reading includes a September correction. The heatmap preserves the original September data. These figures overlap each other and the task ledger.
 
 ![Daily AI token usage](guides/statistics/media/token-activity.png?v=c9d4aa233dec)
 
 [Measurements](guides/statistics/myscoutee/measurements.json) · [Method](guides/statistics/myscoutee/METHOD.md) · [Daily totals](guides/statistics/account-coverage.json)
+
+[MyScoutee](guides/statistics/myscoutee/README.md) · **140 measured tasks** · **49,051,120,823 tokens** · **1,261.275 allocated h** · **$36,036.85 estimated Standard API equivalent**
 
 ## AI Pilot delivery
 
@@ -42,15 +42,19 @@ Measured through `2026-10-27T18:56:15.654Z`: **55,517,627 tokens**, **3.297411 a
 
 Full task: **14,834,641 tokens**, **0.823521 active / 0.798249 allocated h**, **$21.07 estimated Standard API equivalent**, **gpt-6-astra / high**, through `2026-10-25T16:43:58.451Z`. The previous 18-minute figure covered only the continuation. [Complete task and Project snapshot](guides/statistics/math/README.md).
 
+## MyScoutee 1.6
+
+[MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) combines workspace image access, the shared article covers, consent, Firebase startup and Android build 1 in [1.6.1](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.1).
+
+[MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) · **203,821,321 recorded tokens** · **4.395 allocated h** · **$113.65 estimated Standard API equivalent**
+
+[1.6.0](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.0) shipped with Go and Angular. [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.6.0) supports seven server languages. Only [manual Google Play publication](https://github.com/fssrepository/myscoutee-roadmap/issues/181) remains open.
+
+[MSC-133 to MSC-142](guides/statistics/myscoutee/README.md#december-releases) · **4,134,686,505 tokens** · **90.854 allocated h** · **$2,340.51 estimated Standard API equivalent**
+
 ## MyScoutee 1.5.2
 
-[MSC-132](https://github.com/fssrepository/myscoutee-roadmap/issues/172) establishes the Java baseline for MyScoutee and MyScoutee Template. Both applications pin their server repositories at `server/app`, build Java from `server/app/java` and default to `SERVER_LANGUAGE=java`. The shared Java libraries live in `myscoutee-base/server/java`. Both projects passed dev, E2E and local production startup checks and their KVM workload checks.
-
-The signed [backend](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.5.2) and [template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.5.2) partial updates ship the server and nginx images for existing 1.5.0 installations. They retain the installed Compose service name. New installations built from the 1.5.2 source use `server:8080`. [Android build 7](https://github.com/fssrepository/myscoutee-mobile/releases/tag/v1.5.2) includes the matching frontend.
-
-## MyScoutee 1.6.0 planned
-
-[MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173) will add Go and Rust implementations for both products and their shared libraries once the 1.5.2 Java baseline is stable.
+[MSC-132](https://github.com/fssrepository/myscoutee-roadmap/issues/172) established the Java baseline and language selection for [MyScoutee](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.5.2) and [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.5.2). [Android build 7](https://github.com/fssrepository/myscoutee-mobile/releases/tag/v1.5.2) includes the matching frontend.
 
 ## MyScoutee 1.5.1
 
@@ -69,8 +73,6 @@ Measured across **14 retained Codex sessions** through `2026-10-28T04:07:42Z`: *
 [MSC-129](https://github.com/fssrepository/myscoutee-roadmap/issues/168) is **Done**: CI/CD lab, integrated release/dependency flow, accepted template monolith/KVM/VMware, three branded manuals, permanent Pages branches and centered document loading. The GitHub Actions conversion is included and inactive. Sources remain **1.5.0**; no Netcup deployment.
 
 **337,935,588 tokens**, **15.062277 active / 15.062277 allocated hours**, **2,774 unique responses**, **$426.03 frozen Standard API equivalent**, through `2026-10-26T15:05:40Z`. Five retained sessions; shared effort counted once.
-
-131 tracked tasks, 130 measured. **44,916,434,318 tokens**, **1,170.422 allocated h**, **$33,696.34 estimated Standard API equivalent**. [Ledger and method](guides/statistics/myscoutee/README.md).
 
 ## Previous product delivery
 

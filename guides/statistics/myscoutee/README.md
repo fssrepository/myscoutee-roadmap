@@ -1,6 +1,6 @@
 # Restorable Project history
 
-Project snapshot checked 17 December 2026. 131 tracked tasks, 130 measured. **44,916,434,318 tokens**, **1,170.422 allocated h**, **$33,696.34 estimated Standard API equivalent**. [Live Project](https://github.com/users/fssrepository/projects/2) · [Canonical complete backup](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee).
+[Live Project](https://github.com/users/fssrepository/projects/2) · 23 December 2026 · **140 measured tasks** · **49,051,120,823 tokens** · **1,261.275 allocated h** · **$36,036.85 estimated Standard API equivalent**
 
 `project.json` preserves full issue bodies, statuses, typed field values and views. `measurements.json` preserves model/token/cost/time components and assumptions. `commit-map.json` links original and task-prefixed commit IDs. CSV/JSON provide convenient presentation exports. Recorded root intervals are retained in compressed JSON for timing reconstruction; there are no private chat texts.
 
@@ -24,13 +24,7 @@ Repository associations are included in `project.json`. Set `GITHUB_REPOSITORY_T
 
 ## Subsequent task measurements
 
-The October 9 MSC-120/121 token update is retained in the existing
-`measurements.json` `post_control_task_usage` ledger and in the live Project.
-The 111-task calibration remains historical; the complete 131-task restoration snapshot also retains later task bodies and statuses. Mixed-session
-attribution and exact measurement cutoffs are recorded beside each total.
-The current README summary uses `current_project_totals`, merging measurements by
-stable task ID. It includes MSC-114/115/116/117/118/119/120/121/122/123/124/125/126/127/128/129/130/131/132 once and preserves MSC-113 already present
-in the historical total. [MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173) (1.6.0) is **Todo** for Go and Rust. The recovered MSC-114 initial batch is separate from later MSC-123 work.
+The ledger merges the historical 111 tasks with subsequent measurements by task ID. It counts MSC-113 once and keeps the initial MSC-114 batch separate from later MSC-123 work. See `post_control_task_usage` for the windows and `current_project_totals` for the combined figures.
 
 ## MSC-121 closeout
 
@@ -64,7 +58,6 @@ Closed / Project Done for the accepted development scope. **105,282,015 tokens**
 ## MSC-118 usage update
 
 **182,287,382 tokens**, **4.680690 active / 4.369485 allocated hours**, **$242.00 frozen Standard API equivalent**, through `2026-10-16T14:49:00Z`. Includes implementation, checklist preparation, QA, shared-list corrections and reverted attempts. Reproduce with `measure-msc118.py --cutoff 2026-10-16T14:49:00Z`. Scoped eight-step guide QA is PASS / CLOSED; template regression 1–32 PASS / CLOSED on October 17, accounted under MSC-122.
-
 
 ## October 17 history consolidation
 
@@ -129,7 +122,6 @@ The measurement combines **ten retained Codex sessions**, including continuation
 
 [Reproduce the measurement](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/measure-msc128.py) · [Ledger and method](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee). Existing frozen rates and the October 24 supplement are reused. API equivalent is an estimate, not an invoice. Account usage and task usage overlap and must not be added.
 
-
 126 tracked tasks; all 126 measured. **43,227,640,078 tokens**, **1,121.982 allocated h**, **$32,841.01 Standard API equivalent**. Costs are estimates, not invoices.
 
 ## MSC-129 closeout
@@ -170,7 +162,6 @@ Full workspace audit includes the 25 owned repositories and their frontend check
 
 [Detailed qualification](https://github.com/fssrepository/myscoutee-ci/blob/master/guides/development/ci/verification.md) · [Completed plan](https://github.com/fssrepository/myscoutee-ci/blob/master/guides/development/ci/MSC-129-plan.md)
 
-
 Reproduce with `python3 guides/statistics/myscoutee/measure-msc129.py`. Five root sessions, globally deduplicated responses and unioned active intervals; shared effort counted once.
 
 ## MSC-130 closeout
@@ -181,6 +172,10 @@ The task ledger records **506,533,141 tokens**, **4,624 unique responses**, **8.
 
 ## December releases
 
-[MSC-131](https://github.com/fssrepository/myscoutee-roadmap/issues/171) (1.5.1) and [MSC-132](https://github.com/fssrepository/myscoutee-roadmap/issues/172) (1.5.2) are **Done**. The Java baseline includes the server submodules, three startup profiles, KVM builds and signed partial updates. [MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173) (1.6.0) is **Todo** for Go and Rust.
+[MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) combines workspace image access, the shared article covers, consent, Firebase startup and Android build 1 in [1.6.1](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.1).
 
-Both boards share the same usage records. The [MyScoutee ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee) counts each task once.
+[MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) · **203,821,321 recorded tokens** · **4.395 allocated h** · **$113.65 estimated Standard API equivalent**
+
+1.6.0 shipped for both products. [MSC-141](https://github.com/fssrepository/myscoutee-roadmap/issues/181) remains open for manual Google Play publication.
+
+[MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173)–[MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) cover 27,646 unique responses in eight sessions from 17 to 23 December. They account for **4,134,686,505 tokens**, **90.854 allocated h** and **$2,340.51 estimated Standard API equivalent**. [Task breakdown](../README.md#current-task-measurements) · [Method](METHOD.md#msc-133-to-msc-142) · [Earlier 1.5.1](https://github.com/fssrepository/myscoutee-roadmap/issues/171) · [1.5.2](https://github.com/fssrepository/myscoutee-roadmap/issues/172)

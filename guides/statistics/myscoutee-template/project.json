@@ -10,8 +10,8 @@
     "title": "MyScoutee Template",
     "url": "https://github.com/users/fssrepository/projects/6",
     "public": true,
-    "shortDescription": "Template 1.5.2 · MSC-131 and MSC-132 Done · Seven shared tasks",
-    "readme": "# MyScoutee Template\n\n[MSC-131](https://github.com/fssrepository/myscoutee-roadmap/issues/171) (1.5.1) and [MSC-132](https://github.com/fssrepository/myscoutee-roadmap/issues/172) (1.5.2) are **Done**. The Java baseline includes the server submodules, three startup profiles, KVM builds and signed partial updates.\n\nBoth boards share the same usage records. The [MyScoutee ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee) counts each task once."
+    "shortDescription": "Template 1.6.0 · Seven server languages · 16 shared tasks",
+    "readme": "# MyScoutee Template\n\nTemplate 1.6.0 includes seven server languages and an optional React example. [MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) updated its partial release workflow, database startup, MinIO image source and Firebase checks.\n\nShared work counts once in the [MyScoutee ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee)."
   },
   "fields": [
     {
@@ -130,7 +130,7 @@
     {
       "task_id": "MSC-122",
       "title": "MSC-122: Extract reusable UI components and a generic MyScoutee template",
-      "body": "Delivered **MyScoutee Template 1.4.0** and **MyScoutee Components 1.4.0** on October 12, 2026.\n\n- [x] Separate reusable components and generic application foundations from product-specific domains.\n- [x] Keep MyScoutee consuming the same component owners and preserve its qualified behavior.\n- [x] Qualify local/HTTP login, consent, profiles, SmartList, chat and retained operator/admin capabilities.\n- [x] Qualify monolith/KVM, packaging, signed updates, recovery and publication.\n- [x] Install the exact published template DEB on VMware and complete the two-member login/SmartList/chat/logout smoke.\n- [x] Publish branded PDF manuals, GitHub Pages and the components npm package.\n\n[Template and documentation](https://github.com/fssrepository/myscoutee-template) · [Live demo](https://fssrepository.github.io/myscoutee-template-frontend/) · [Template 1.4.0](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.4.0) · [Components 1.4.0](https://github.com/fssrepository/myscoutee-components/releases/tag/v1.4.0)\n\n**Checklist: 33/33 tasks and 118/118 subtasks DONE.** Git history, roadmap/account usage and heatmap are updated. The [Template Project](https://github.com/users/fssrepository/projects/6) connects both template repositories. The LinkedIn article, short sharing post and branded cover are committed in the private backend guides. General MyScoutee feature-QA campaigns remain separate.\n\n## Template regression closeout — 2026-10-17\n\nTemplate regression 1–32 PASS / CLOSED, including point 31 call/notification deltas and point 32 fixture/runtime cleanup. Accepted evidence retained; omitted consumers N/A. New DEB build/installation not claimed.\n\nThe HTTP operator OAuth/login return now uses the existing common entry completion flow. Normal media/job configuration persists in canonical seeds and upgrade migration; test actors/faults were removed. Browser evidence, focused native checks and local/HTTP/KVM variants apply only to the scopes recorded in the existing [regression evidence](https://github.com/fssrepository/myscoutee-template/blob/master/guides/qa/evidence/general/MSC115-TEMPLATE-REGRESSION.json). The checklist was retained. Owned browser sessions and test processes are closed; original support services restored.\n\nMSC-122 measured usage: **1,304,324,997 tokens**, **46.917611 active / 46.804358 allocated hours**, through **2026-10-17T07:51:53.465Z**. Original October 12 delivery: 1,134,112,133; regression increment: 170,212,864. Corrections, reverted attempts and failure/recovery are included. Full API equivalent is unavailable; $1,576.71 is a frozen known-rate subtotal only. Both Projects show the same shared task; usage is counted once. [Measurement components and reproduction](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee). Final accounting/publication after cutoff is excluded.\n",
+      "body": "Delivered **MyScoutee Template 1.4.0** and **MyScoutee Components 1.4.0** on October 12, 2026.\n\n- [x] Separate reusable components and generic application foundations from product-specific domains.\n- [x] Keep MyScoutee consuming the same component owners and preserve its qualified behavior.\n- [x] Qualify local/HTTP login, consent, profiles, SmartList, chat and retained operator/admin capabilities.\n- [x] Qualify monolith/KVM, packaging, signed updates, recovery and publication.\n- [x] Install the exact published template DEB on VMware and complete the two-member login/SmartList/chat/logout smoke.\n- [x] Publish branded PDF manuals, GitHub Pages and the components npm package.\n\n[Template and documentation](https://github.com/fssrepository/myscoutee-template) · [Live demo](https://fssrepository.github.io/myscoutee-template-frontend/) · [Template 1.4.0](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.4.0) · [Components 1.4.0](https://github.com/fssrepository/myscoutee-components/releases/tag/v1.4.0)\n\n**Checklist: 33/33 tasks and 118/118 subtasks DONE.** Git history, roadmap/account usage and heatmap are updated. The [Template Project](https://github.com/users/fssrepository/projects/6) connects both template repositories. The LinkedIn article, short sharing post and branded cover are committed in the private backend guides. General MyScoutee feature-QA campaigns remain separate.\n\n## Template regression closeout — 2026-10-17\n\nTemplate regression 1–32 PASS / CLOSED, including point 31 call/notification deltas and point 32 fixture/runtime cleanup. Accepted evidence retained; omitted consumers N/A. New DEB build/installation not claimed.\n\nThe HTTP operator OAuth/login return now uses the existing common entry completion flow. Normal media/job configuration persists in canonical seeds and upgrade migration; test actors/faults were removed. Browser evidence, focused native checks and local/HTTP/KVM variants apply only to the scopes recorded in the existing [regression evidence](https://github.com/fssrepository/myscoutee-template/blob/master/guides/qa/evidence/general/MSC115-TEMPLATE-REGRESSION.json). The checklist was retained. Owned browser sessions and test processes are closed; original support services restored.\n\nMSC-122 measured usage: **1,304,324,997 tokens**, **46.917611 active / 46.804358 allocated hours**, through **2026-10-17T07:51:53.465Z**. Original October 12 delivery: 1,134,112,133; regression increment: 170,212,864. Corrections, reverted attempts and failure/recovery are included. Standard API equivalent is $1,599.94 after adding the documented October 24 missing-model rate; original delivery valuation is preserved. Both Projects show the same shared task; usage is counted once. [Measurement components and reproduction](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee). Final accounting/publication after cutoff is excluded.\n\n\n## Completed usage fields\n\nMeasured period: **2026-10-09 to 2026-10-17T07:51:53.465Z (UTC)**. **1,304,324,997 tokens**, **46.917611 active / 46.804358 allocated hours**, **$1,599.94 Standard API equivalent**. The missing gpt-6.1-sol valuation uses the official October 24 rates; previous priced components and task boundaries are preserved. This is an API-equivalent estimate, not subscription billing. [Measurement and method](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee).\n",
       "state": "CLOSED",
       "state_reason": "COMPLETED",
       "issue": {
@@ -150,13 +150,14 @@
         "Allocated h": 46.804358,
         "Models": "gpt-6-astra; gpt-6.1-sol",
         "Reasoning": "high; xhigh",
-        "Evidence": "Template regression 1–32 PASS / CLOSED, including point 31 call/notification deltas and point 32 fixture/runtime cleanup. Accepted evidence retained; omitted consumers N/A. New DEB build/installation not claimed. MSC-122: 1,304,324,997 tokens, 8,673 responses through 2026-10-17T07:51:53.465Z; includes original delivery, regression, corrections and failed attempts. Full API cost unavailable."
+        "Evidence": "Template regression 1–32 PASS / CLOSED, including point 31 call/notification deltas and point 32 fixture/runtime cleanup. Accepted evidence retained; omitted consumers N/A. New DEB build/installation not claimed. MSC-122: 1,304,324,997 tokens, 8,673 responses through 2026-10-17T07:51:53.465Z; includes original delivery, regression, corrections and failed attempts. Measured 2026-10-09 to 2026-10-17T07:51:53.465Z; $1,599.94 Standard API equivalent with October 24 rate supplement.",
+        "API equiv USD": 1599.94
       }
     },
     {
       "task_id": "MSC-123",
       "title": "MSC-123: Qualify VM and Netcup deployment with required security and dependency fixes",
-      "body": "Prepare and qualify the deployment on VMware and Netcup, including verified security/dependency fixes.\n\nExecution order and observed status (2026-10-17):\n1. [x] Resolve the 15 reported frontend CodeQL alerts (#36–50). [Verification run](https://github.com/fssrepository/myscoutee/actions/runs/39018412934): success; no open alerts in the recorded scan. Focused regressions retained.\n2. [x] Assess and apply verified dependency updates, including Firebase and Playwright, in the main application and template.\n3. [x] Complete the agreed VMware/device five-point scope: registration/login and Work/Community invitations accepted by the user; actual Firebase/Android push, warmed cache/offline/reconnect and native PWA Back/guide/menu/background/reopen passed. Repair verified installer data, invitation, profile-ID, session/cache and worker-update defects. [Evidence](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.1/guides/qa/checklists/group/MSC-115_LIVE_DEPLOYMENT_QA.md).\n4. [x] Upgrade production Netcup to the exact signed 1.4.1 Debian release. Complete data/configuration backup verified. Package-owned migrations and host qualification PASS; all nine containers healthy, 13/13 public HTTPS checks and isolated read-only Angular render PASS. Retained production document IDs, media and existing secrets/TLS keys verified. [Deployment evidence](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.1/guides/qualification/evidence/NETCUP_1.4.1_20261017.json).\n5. [x] Publish [MyScoutee 1.4.1](https://github.com/fssrepository/myscoutee/releases/tag/v1.4.1). The owner uploaded the exact signed DEB; all nine asset identities agree. Canonical public release discovery, downloaded signed catalog/manifest/key and the actual DEB URL passed. Seven images and all six artifact preflight gates PASS. The temporary untagged label was removed after binding the release to v1.4.1. The main candidate retains its prior VMware scope; no new VMware main-candidate reinstall or rollback drill is claimed.\n6. [x] Port every shared MSC-123 fix applicable to retained template functions: Firebase network/session preservation, real-profile cache identity, PWA activation, consent identity, editor/badge layout and selected worker index bootstrap. Template 137/137 focused tests, 68-index parity, full actual-DEB audit, signatures, five-image publication and exact signed candidate VMware install passed. Seven healthy services, 13 TLS-enabled external checks and the two-member login/SmartList/chat/reload/logout UI smoke passed. [Template 1.4.1](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.4.1) is published with all nine matching assets. Owner DEB upload verified; public signed metadata, artifact signatures, catalog signature, canonical discovery and the actual DEB URL PASS. No KVM/monolith replay.\n7. [x] Publish [Components 1.4.1](https://github.com/fssrepository/myscoutee-components/releases/tag/v1.4.1) to GitHub Packages. 9/9 focused tests and library build passed; registry download is byte-identical to the released tarball. Consolidated source commits and v1.4.1 tags are pushed.\n\n## Measured effort\n\n**347,361,510 tokens**, **5.688961 active / 5.688961 allocated hours**, **1,662 unique responses**, through `2026-10-17T14:40:04.051000+00:00`. Reproduce with `measure-msc123.py --cutoff 2026-10-17T14:40:04.051000+00:00` in the [measurement ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee).\n\nIncludes implementation, VMware repairs, failed/reverted attempts, corrections, real-device QA, consolidation, app/template signed release preparation, Components registry publication and requested template VMware install/UI smoke, canonical app/template publication verification and the requested production Netcup 1.4.1 upgrade/verification through the cutoff. Explicit windows exclude preceding template QA/accounting and its separate closeout. Response IDs are deduplicated and concurrent root intervals unioned; tool waits count, idle gaps do not. Shared repository work is counted once. Later accounting/publication writes are excluded. Cached input is within input and reasoning within output. Full API valuation is unavailable because the existing frozen ledger has no gpt-6.1-sol rate; no rate is invented.\n\nMSC-123 is Done; all seven ordered steps are complete. The upgrade does not claim an independent rollback, power-loss or sustained-load drill. Commits use the `[MSC-123]` prefix and the consolidated `v1.4.1` source tags. [Release artifacts and limits](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.1/guides/releases/v1.4.1.md).\n",
+      "body": "Prepare and qualify the deployment on VMware and Netcup, including verified security/dependency fixes.\n\nExecution order and observed status (2026-10-17):\n1. [x] Resolve the 15 reported frontend CodeQL alerts (#36–50). [Verification run](https://github.com/fssrepository/myscoutee/actions/runs/39018412934): success; no open alerts in the recorded scan. Focused regressions retained.\n2. [x] Assess and apply verified dependency updates, including Firebase and Playwright, in the main application and template.\n3. [x] Complete the agreed VMware/device five-point scope: registration/login and Work/Community invitations accepted by the user; actual Firebase/Android push, warmed cache/offline/reconnect and native PWA Back/guide/menu/background/reopen passed. Repair verified installer data, invitation, profile-ID, session/cache and worker-update defects. [Evidence](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.1/guides/qa/checklists/group/MSC-115_LIVE_DEPLOYMENT_QA.md).\n4. [x] Upgrade production Netcup to the exact signed 1.4.1 Debian release. Complete data/configuration backup verified. Package-owned migrations and host qualification PASS; all nine containers healthy, 13/13 public HTTPS checks and isolated read-only Angular render PASS. Retained production document IDs, media and existing secrets/TLS keys verified. [Deployment evidence](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.1/guides/qualification/evidence/NETCUP_1.4.1_20261017.json).\n5. [x] Publish [MyScoutee 1.4.1](https://github.com/fssrepository/myscoutee/releases/tag/v1.4.1). The owner uploaded the exact signed DEB; all nine asset identities agree. Canonical public release discovery, downloaded signed catalog/manifest/key and the actual DEB URL passed. Seven images and all six artifact preflight gates PASS. The temporary untagged label was removed after binding the release to v1.4.1. The main candidate retains its prior VMware scope; no new VMware main-candidate reinstall or rollback drill is claimed.\n6. [x] Port every shared MSC-123 fix applicable to retained template functions: Firebase network/session preservation, real-profile cache identity, PWA activation, consent identity, editor/badge layout and selected worker index bootstrap. Template 137/137 focused tests, 68-index parity, full actual-DEB audit, signatures, five-image publication and exact signed candidate VMware install passed. Seven healthy services, 13 TLS-enabled external checks and the two-member login/SmartList/chat/reload/logout UI smoke passed. [Template 1.4.1](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.4.1) is published with all nine matching assets. Owner DEB upload verified; public signed metadata, artifact signatures, catalog signature, canonical discovery and the actual DEB URL PASS. No KVM/monolith replay.\n7. [x] Publish [Components 1.4.1](https://github.com/fssrepository/myscoutee-components/releases/tag/v1.4.1) to GitHub Packages. 9/9 focused tests and library build passed; registry download is byte-identical to the released tarball. Consolidated source commits and v1.4.1 tags are pushed.\n\n## Measured effort\n\n**347,361,510 tokens**, **5.688961 active / 5.688961 allocated hours**, **1,662 unique responses**, through `2026-10-17T14:40:04.051000+00:00`. Reproduce with `measure-msc123.py --cutoff 2026-10-17T14:40:04.051000+00:00` in the [measurement ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee).\n\nIncludes implementation, VMware repairs, failed/reverted attempts, corrections, real-device QA, consolidation, app/template signed release preparation, Components registry publication and requested template VMware install/UI smoke, canonical app/template publication verification and the requested production Netcup 1.4.1 upgrade/verification through the cutoff. Explicit windows exclude preceding template QA/accounting and its separate closeout. Response IDs are deduplicated and concurrent root intervals unioned; tool waits count, idle gaps do not. Shared repository work is counted once. Later accounting/publication writes are excluded. Cached input is within input and reasoning within output. Standard API equivalent is $49.04 using the documented October 24 gpt-6.1-sol rate.\n\nMSC-123 is Done; all seven ordered steps are complete. The upgrade does not claim an independent rollback, power-loss or sustained-load drill. Commits use the `[MSC-123]` prefix and the consolidated `v1.4.1` source tags. [Release artifacts and limits](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.1/guides/releases/v1.4.1.md).\n\n\n## Completed usage fields\n\nMeasured period: **2026-10-17 to 2026-10-17T14:40:04.051000+00:00 (UTC)**. **347,361,510 tokens**, **5.688961 active / 5.688961 allocated hours**, **$49.04 Standard API equivalent**. The missing gpt-6.1-sol valuation uses the official October 24 rates; previous priced components and task boundaries are preserved. This is an API-equivalent estimate, not subscription billing. [Measurement and method](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee).\n",
       "state": "CLOSED",
       "state_reason": "completed",
       "issue": {
@@ -175,14 +176,15 @@
         "Allocated h": 5.688961,
         "Models": "gpt-6.1-sol",
         "Reasoning": "high",
-        "Evidence": "MSC-123 complete: VMware/device scope closed; app/template signed 1.4.1 and Components registry published. Production Netcup upgraded from package 1.3.0 / frontend 1.3.3 to exact signed 1.4.1; host qualification, 13 public checks, Angular render and retained-data checks PASS. 347,361,510 tokens / 5.688961 allocated h through 2026-10-17T14:40:04.051000+00:00; shared allocation counted once. Full API cost unavailable.",
-        "Finished": "2026-10-17"
+        "Evidence": "MSC-123 complete: VMware/device scope closed; app/template signed 1.4.1 and Components registry published. Production Netcup upgraded from package 1.3.0 / frontend 1.3.3 to exact signed 1.4.1; host qualification, 13 public checks, Angular render and retained-data checks PASS. 347,361,510 tokens / 5.688961 allocated h through 2026-10-17T14:40:04.051000+00:00; shared allocation counted once. Measured 2026-10-17 to 2026-10-17T14:40:04.051000+00:00; $49.04 Standard API equivalent with October 24 rate supplement.",
+        "Finished": "2026-10-17",
+        "API equiv USD": 49.04
       }
     },
     {
       "task_id": "MSC-126",
       "title": "MSC-126: Reduce initial loading and release MyScoutee 1.4.5",
-      "body": "The prioritized MSC-126 delivery batch is complete and released as **1.4.5**.\n\n- HTTP/local constructor cache and feature loading groups preserve the existing mode selector. HTTP startup excludes local services/seeds; standalone startup excludes HTTP services. Main has 82 application chunks plus the worker, with two startup files; template HTTP has 31 chunks.\n- Preferred browser language starts directly. HTTP startup requests no local EN/HU catalog and uses backend/cache data. Full version equality controls catalog refresh. Reviewed UI captions use semantic keys; user content and canonical values keep their identities.\n- Owned article/room media uses direct WebP URLs through the existing numbered migration runner. Main 024/025 handle pinned key renames and the two intentionally blocked/deleted demo profiles; template 019 independently handles its own applicable keys. Normal upload variants and retained originals preserve their prior contract.\n- Both mobile setup popups select the existing fullscreen behavior. Roboto 400/500 remain unchanged at the owner's request.\n- Five repositories have one consolidated MSC-126 source commit each after the prior numbered task, with coordinated `v1.4.5` tags and GitHub releases. Five GHCR images and Components 1.4.5 are published with immutable digests/integrity verified. Standalone artifacts include each project's own base path and profile.\n- Netcup runs 1.4.5: **13/13 public checks**, all nine containers healthy, all 82 served JS hashes and four 9,174-message catalogs verified. Seven production user documents and all indexes are unchanged. Media 947→971: 25 additions, one exact old room PNG removed, no changes to other existing objects; all 17 originals retained. VMware also verified; its three HTTP-listener checks skip through the custom HTTPS tunnel. Installed DEBs remain 1.4.1.\n- Fresh independent HU mobile profiles on both hosts: one navigation per cold/warm run, no local EN/HU requests, no EN→HU heading switch and no JS errors. Focused frontend/backend/grouping/input/migration checks passed. No full frontend suite rerun, matched Lighthouse score claim, new template-host install, full new DEB qualification or rollback/power-loss drill.\n\n[Main release](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.4.5) · [Frontend release](https://github.com/fssrepository/myscoutee/releases/tag/v1.4.5) · [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.4.5) · [Components](https://github.com/fssrepository/myscoutee-components/releases/tag/v1.4.5)\n\n[Priorities and remaining Lighthouse items](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.5/guides/plans/MSC-126_LIGHTHOUSE_GAINS.md) · [Full chunk inventory](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.5/guides/plans/MSC-126_BUNDLE_INVENTORY.md) · [Deployment receipt](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.5/guides/qualification/evidence/RELEASE_1.4.5_20261021.json)\n\n## Measured effort\n\n**288,442,597 tokens**, **9.919969 active / 9.919969 allocated hours**, **1,513 unique responses**, through `2026-10-21T23:51:01Z`. Models: gpt-6.1-sol; reasoning: high; xhigh. Reproduce with `measure-msc126.py --cutoff 2026-10-21T23:51:01Z` in the [canonical ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee).\n\nIncludes implementation, corrections, reverted attempts, focused tests, template/shared-component applicability, migration, VMware, source consolidation, GitHub/GHCR/npm publication and Netcup deployment/verification through the cutoff. Response IDs are deduplicated; observed root active intervals are unioned, including tool/build/network waits and excluding idle gaps. Cached input is inside input and reasoning inside output. This is one shared allocation across the projects, not a per-repository sum. Final accounting after cutoff is excluded. No frozen rate exists for the measured models, so full API cost is unavailable. Historical account controls and account heatmap remain unchanged. MSC-125 remains unmeasured; its usage is not invented here.\n",
+      "body": "The prioritized MSC-126 delivery batch is complete and released as **1.4.5**.\n\n- HTTP/local constructor cache and feature loading groups preserve the existing mode selector. HTTP startup excludes local services/seeds; standalone startup excludes HTTP services. Main has 82 application chunks plus the worker, with two startup files; template HTTP has 31 chunks.\n- Preferred browser language starts directly. HTTP startup requests no local EN/HU catalog and uses backend/cache data. Full version equality controls catalog refresh. Reviewed UI captions use semantic keys; user content and canonical values keep their identities.\n- Owned article/room media uses direct WebP URLs through the existing numbered migration runner. Main 024/025 handle pinned key renames and the two intentionally blocked/deleted demo profiles; template 019 independently handles its own applicable keys. Normal upload variants and retained originals preserve their prior contract.\n- Both mobile setup popups select the existing fullscreen behavior. Roboto 400/500 remain unchanged at the owner's request.\n- Five repositories have one consolidated MSC-126 source commit each after the prior numbered task, with coordinated `v1.4.5` tags and GitHub releases. Five GHCR images and Components 1.4.5 are published with immutable digests/integrity verified. Standalone artifacts include each project's own base path and profile.\n- Netcup runs 1.4.5: **13/13 public checks**, all nine containers healthy, all 82 served JS hashes and four 9,174-message catalogs verified. Seven production user documents and all indexes are unchanged. Media 947→971: 25 additions, one exact old room PNG removed, no changes to other existing objects; all 17 originals retained. VMware also verified; its three HTTP-listener checks skip through the custom HTTPS tunnel. Installed DEBs remain 1.4.1.\n- Fresh independent HU mobile profiles on both hosts: one navigation per cold/warm run, no local EN/HU requests, no EN→HU heading switch and no JS errors. Focused frontend/backend/grouping/input/migration checks passed. No full frontend suite rerun, matched Lighthouse score claim, new template-host install, full new DEB qualification or rollback/power-loss drill.\n\n[Main release](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.4.5) · [Frontend release](https://github.com/fssrepository/myscoutee/releases/tag/v1.4.5) · [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.4.5) · [Components](https://github.com/fssrepository/myscoutee-components/releases/tag/v1.4.5)\n\n[Priorities and remaining Lighthouse items](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.5/guides/plans/MSC-126_LIGHTHOUSE_GAINS.md) · [Full chunk inventory](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.5/guides/plans/MSC-126_BUNDLE_INVENTORY.md) · [Deployment receipt](https://github.com/fssrepository/myscoutee-backend/blob/v1.4.5/guides/qualification/evidence/RELEASE_1.4.5_20261021.json)\n\n## Measured effort\n\n**288,442,597 tokens**, **9.919969 active / 9.919969 allocated hours**, **1,513 unique responses**, through `2026-10-21T23:51:01Z`. Models: gpt-6.1-sol; reasoning: high; xhigh. Reproduce with `measure-msc126.py --cutoff 2026-10-21T23:51:01Z` in the [canonical ledger](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee).\n\nIncludes implementation, corrections, reverted attempts, focused tests, template/shared-component applicability, migration, VMware, source consolidation, GitHub/GHCR/npm publication and Netcup deployment/verification through the cutoff. Response IDs are deduplicated; observed root active intervals are unioned, including tool/build/network waits and excluding idle gaps. Cached input is inside input and reasoning inside output. This is one shared allocation across the projects, not a per-repository sum. Final accounting after cutoff is excluded. The missing model rate is supplemented from official Standard API pricing verified October 24. Historical account controls and account heatmap remain unchanged. MSC-125 usage was subsequently recovered from its dedicated session during the MSC-127 accounting closeout.\n\n\n## Completed usage fields\n\nMeasured period: **2026-10-21 to 2026-10-21T23:51:01Z (UTC)**. **288,442,597 tokens**, **9.919969 active / 9.919969 allocated hours**, **$51.19 Standard API equivalent**. The missing gpt-6.1-sol valuation uses the official October 24 rates; previous priced components and task boundaries are preserved. This is an API-equivalent estimate, not subscription billing. [Measurement and method](https://github.com/fssrepository/myscoutee-roadmap/tree/master/guides/statistics/myscoutee).\n",
       "state": "CLOSED",
       "state_reason": "completed",
       "issue": {
@@ -202,7 +204,8 @@
         "Allocated h": 9.919969,
         "Models": "gpt-6.1-sol",
         "Reasoning": "high; xhigh",
-        "Evidence": "MSC-126 release batch complete: main/template loading groups and semantic captions, preferred-language/cache startup, guarded WebP/catalog/demo-lifecycle migrations, fullscreen mobile setup. Five v1.4.5 source releases/tags, five GHCR images and Components 1.4.5 published. Netcup 13/13 public checks; nine healthy containers; seven production users and original media retained. VMware verified. Installed DEBs remain 1.4.1. No matched Lighthouse gain or new template host qualification claimed. 288,442,597 tokens / 9.919969 allocated h through 2026-10-21T23:51:01Z; shared template/component effort counted once. Full API valuation unavailable."
+        "Evidence": "MSC-126 release batch complete: main/template loading groups and semantic captions, preferred-language/cache startup, guarded WebP/catalog/demo-lifecycle migrations, fullscreen mobile setup. Five v1.4.5 source releases/tags, five GHCR images and Components 1.4.5 published. Netcup 13/13 public checks; nine healthy containers; seven production users and original media retained. VMware verified. Installed DEBs remain 1.4.1. No matched Lighthouse gain or new template host qualification claimed. 288,442,597 tokens / 9.919969 allocated h through 2026-10-21T23:51:01Z; shared template/component effort counted once. Measured 2026-10-21 to 2026-10-21T23:51:01Z; $51.19 Standard API equivalent with October 24 rate supplement.",
+        "API equiv USD": 51.19
       }
     },
     {
@@ -311,6 +314,248 @@
         "Models": "gpt-6.3-astra",
         "Reasoning": "xhigh",
         "Evidence": "1.5.2 shipped the Java submodules and language selector. Both KVM builds and all three profiles passed. Netcup passed 14 checks and Android build 7 was installed. 148,731,249 tokens through 2026-12-17T11:38:02.938Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-133",
+      "title": "MSC-133 — MyScoutee 1.6.0 Go and Rust server implementations",
+      "body": "Start after the Java baseline in #172 is stable.\n\n- [x] Implement Go and Rust in parallel across MyScoutee and MyScoutee Template, keeping shared code in the language-specific MyScoutee Base libraries.\n- [x] Enable `go` and `rust` through the `SERVER_LANGUAGE` setting delivered in 1.5.2.\n- [x] Keep the existing monolith and microservice behavior. Each selected implementation should run directly.\n- [x] Check core contracts with focused language-specific tests and reuse the product end-to-end suites.\n- [x] Compare response time, throughput and memory against the Java baseline with matching data, loads and deployment limits.\n\n## Delivery and verification\n\nBoth products can select a standalone Java, Go or Rust server. The shared libraries live in MyScoutee Base. The KVM deployments use eight application services for MyScoutee and four for Template.\n\nThe benchmark compared five public reads within each product and deployment. The initial benchmark recorded HTTP 200 on all 549,350 timed monolith requests and all 70,265 timed KVM requests. The report separates latency, throughput and memory by deployment. These figures apply to the measured reads.\n\n[Backend](https://github.com/fssrepository/myscoutee-backend/commit/8d933b81f09131ecf7bde8c593155a508fde3789) · [Template](https://github.com/fssrepository/myscoutee-template/commit/97ab072f89059103d099e741194aa0635f20c666) · [Server](https://github.com/fssrepository/myscoutee-server/commit/ade519b07fef222f65ec498a0e3f47e089ba88c7) · [Base](https://github.com/fssrepository/myscoutee-base/commit/71c9dd42cc5c69a2b434d151974cf51fb51001a4) · [Benchmark results](https://github.com/fssrepository/myscoutee-backend/blob/8d933b81f09131ecf7bde8c593155a508fde3789/guides/development/reference/server-performance-1.6.0.md#monolith-public-reads)\n\n## Measured effort\n\n**1,624,458,626 tokens** across 1 retained Codex session and 10,940 unique responses through `2026-12-19T09:02:15.452Z`. The measured intervals cover **40.403211 active hours** and **40.403211 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$944.44** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nGo and Rust migration from Java 1.5.2, shared libraries, monolith and KVM checks, benchmarks and consolidation. Includes abandoned changes and the wait inside the overnight turn. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 173,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/173",
+        "node_id": "I_kwDOU1_9-s8AAAABpanPvA"
+      },
+      "values": {
+        "Task ID": "MSC-133",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-17",
+        "Finished": "2026-12-19",
+        "Tokens M": 1624.458626,
+        "API equiv USD": 944.44,
+        "Active h": 40.403211,
+        "Allocated h": 40.403211,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "Both products run Java, Go and Rust directly. Five benchmark responses matched the reference in each product on the monolith and KVM. 1,624,458,626 tokens through 2026-12-19T09:02:15.452Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-134",
+      "title": "MSC-134 — Align server permissions, event handling and background jobs across Java, Go and Rust",
+      "body": "## Server corrections\n\n- [x] Apply workspace, profile, membership and payment checks consistently when reading or changing events, bookings and assets.\n- [x] Preserve moderation decisions, recover interrupted work and prevent duplicate notices and refunds on retry.\n- [x] Stream catalogs and demo profiles, keep services isolated and measure HTTP and memory changes across the three languages.\n\nThe 36-item checklist is complete. After the last Rust change, the six monolith builds passed 342 checks. The six KVM deployments passed 231 functional checks and 24 service permission checks.\n\n[Completed checklist](https://github.com/fssrepository/myscoutee-backend/blob/9671123d14bc94369b680011fe23a7c4aed712e5/guides/development/TODO.md) · [Server](https://github.com/fssrepository/myscoutee-server/commit/0e49d031fa2351e5c0dd9dc5b920991c09d345f3) · [Template](https://github.com/fssrepository/myscoutee-template/commit/7b4c0805585eb661aa46b3de6b43c52251484525) · [Performance report](https://github.com/fssrepository/myscoutee-backend/blob/9671123d14bc94369b680011fe23a7c4aed712e5/guides/development/reference/server-performance-1.6.0.md#msc-134-server-measurements)\n\n## Measured effort\n\n**333,357,726 tokens** across 1 retained Codex session and 2,197 unique responses through `2026-12-19T15:32:46.159Z`. The measured intervals cover **6.478166 active hours** and **6.478166 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$177.46** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nServer parity, access checks, HTTP experiments, memory measurements and six deployment profiles through the MSC-134 Git handoff. Includes interleaved early updater preparation. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 174,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/174",
+        "node_id": "I_kwDOU1_9-s8AAAABrGmQAQ"
+      },
+      "values": {
+        "Task ID": "MSC-134",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-19",
+        "Finished": "2026-12-19",
+        "Tokens M": 333.357726,
+        "API equiv USD": 177.46,
+        "Active h": 6.478166,
+        "Allocated h": 6.478166,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "All 36 server checks were completed. The final rerun passed 342 monolith, 231 KVM functional and 24 service permission checks. 333,357,726 tokens through 2026-12-19T15:32:46.159Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-135",
+      "title": "MSC-135 — Preserve the installed server language during updates and enforce access checks",
+      "body": "## Updates and application checks\n\n- [x] Sign a separate Debian catalog for each server language. Verify matching upgrades and rollback, reject duplicate catalogs and prevent cross-language updates.\n- [x] Check event membership and parent relationships on summaries, resources, stages and groups. Keep other bookings intact on individual changes.\n- [x] Limit article cleanup to the editor’s own abandoned uploads. Validate feedback against the generated card and target.\n\nAll seven checklist items passed. Both products ran the monolith and KVM checks for Java, Go and Rust. The catalog exercise used a local QA release.\n\n[Checklist and test results](https://github.com/fssrepository/myscoutee-backend/blob/8019809e1e0380ce145dfd2658a38ca99214d660/guides/development/TODO.md) · [Packaging](https://github.com/fssrepository/myscoutee-packaging/commit/4f6fc0434646e9c0466a4d5975fe82fd4c63b764) · [Server](https://github.com/fssrepository/myscoutee-server/commit/4164de7e5b6220b84dca96b60224b90458d58b5a) · [Template](https://github.com/fssrepository/myscoutee-template/commit/76680c84c653e62a87a74e07d0f38e9dbf477b93)\n\n## Measured effort\n\n**98,297,448 tokens** across 1 retained Codex session and 645 unique responses through `2026-12-19T17:10:40.179Z`. The measured intervals cover **1.631672 active hours** and **1.631672 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$50.88** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nLanguage-specific update catalogs, membership and action fixes, verification and consolidation through the MSC-135 handoff. Includes initial paging and follow-up planning. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 175,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/175",
+        "node_id": "I_kwDOU1_9-s8AAAABrGnc0A"
+      },
+      "values": {
+        "Task ID": "MSC-135",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-19",
+        "Finished": "2026-12-19",
+        "Tokens M": 98.297448,
+        "API equiv USD": 50.88,
+        "Active h": 1.631672,
+        "Allocated h": 1.631672,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "Seven items passed across both products, including signed catalog selection, rollback, event membership, bookings, uploads and feedback. 98,297,448 tokens through 2026-12-19T17:10:40.179Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-136",
+      "title": "MSC-136 — Scope list queries and migrate existing MongoDB installations to 1.6.0",
+      "body": "## Queries and data upgrades\n\n- [x] Narrow service and chat queries while preserving the offset contract used by existing clients. Compare ordered IDs, totals and cursors against MSC-135.\n- [x] Consolidate the 1.5.2 MongoDB baseline and version the 1.6.0 migration and its seed inputs together. Apply the migration to existing volumes through the packaging and Helm paths.\n- [x] Check the fresh and upgrade paths for both products. The four final KVM runs passed 126 checks.\n\nThe Java median for selected services fell from 44.50 ms to 14.97 and 17.78 ms in the two runs. Go improved on the last chat page and slowed on the first. The report retains both results.\n\n[Backend](https://github.com/fssrepository/myscoutee-backend/commit/1a8b074ff0287a7a33dfd440ba41a15d814628df) · [Template](https://github.com/fssrepository/myscoutee-template/commit/61c57d2d3bcd02a6d6a49a03a8aaf5258f1e953c) · [Packaging](https://github.com/fssrepository/myscoutee-packaging/commit/e7b9228b9a24e4f162eefc9c5afa21c8c789ce1c) · [KVM migration](https://github.com/fssrepository/myscoutee-microservices/commit/c2d121d8ed548f7c3deaca79708a39c2f0f2c8a6) · [List measurements](https://github.com/fssrepository/myscoutee-backend/blob/1a8b074ff0287a7a33dfd440ba41a15d814628df/guides/development/reference/server-performance-1.6.0.md#msc-136-backend-list-latency)\n\n## Measured effort\n\n**312,493,842 tokens** across 1 retained Codex session and 2,029 unique responses through `2026-12-20T00:02:55.743Z`. The measured intervals cover **5.669165 active hours** and **5.669165 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$162.22** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nInitial paging changes and rollback, scoped list queries, database baseline, migration and upgrade checks through consolidation. The separate client planning discussion is allocated to MSC-137. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 176,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/176",
+        "node_id": "I_kwDOU1_9-s8AAAABrGnhkQ"
+      },
+      "values": {
+        "Task ID": "MSC-136",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-19",
+        "Finished": "2026-12-20",
+        "Tokens M": 312.493842,
+        "API equiv USD": 162.22,
+        "Active h": 5.669165,
+        "Allocated h": 5.669165,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "List IDs, totals and cursors matched the MSC-135 baseline. Both products passed fresh and upgrade checks on KVM. 312,493,842 tokens through 2026-12-20T00:02:55.743Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-137",
+      "title": "MSC-137 — Open reported messages directly and fix ratings and list pagination",
+      "body": "## Five client fixes\n\n- [x] Resolve the reported message by its verified chat and message IDs, including reports older than the latest 50 messages.\n- [x] Return filter counts with the first ratings page and remove the additional full-list read. Preserve pending pair votes.\n- [x] Use the existing lookup for selected local service providers.\n- [x] Continue admin lists after the displayed rows and avoid redundant dashboard reads.\n- [x] Keep Template sample cards distinct when the page size changes.\n\nThe backend KVM checks covered Java, Go and Rust and the rating counters. The Template KVM check covered the sample cards. The request comparison records browser behavior before and after the fixes.\n\n[Backend](https://github.com/fssrepository/myscoutee-backend/commit/9ae78c35c353df564e3b968e3cdcc10234d4d4b7) · [Server](https://github.com/fssrepository/myscoutee-server/commit/5ad32fd8e278f687d09f284ff8247fc597f325c9) · [Template](https://github.com/fssrepository/myscoutee-template/commit/0c656902fac42a798a69fffe3a85b83379b429b2) · [Browser measurements](https://github.com/fssrepository/myscoutee-backend/blob/9ae78c35c353df564e3b968e3cdcc10234d4d4b7/guides/development/reference/server-performance-1.6.0.md#msc-137-javascript-loading-and-page-requests)\n\n## Measured effort\n\n**54,524,325 tokens** across 1 retained Codex session and 319 unique responses through `2026-12-20T00:55:21.561Z`. The measured intervals cover **0.982931 active hours** and **0.982931 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$26.83** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nClient planning and five fixes covering reported messages, ratings, local providers, administration lists and Template cards. Includes browser and KVM checks. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 177,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/177",
+        "node_id": "I_kwDOU1_9-s8AAAABrGnl7g"
+      },
+      "values": {
+        "Task ID": "MSC-137",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-19",
+        "Finished": "2026-12-20",
+        "Tokens M": 54.524325,
+        "API equiv USD": 26.83,
+        "Active h": 0.982931,
+        "Allocated h": 0.982931,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "Five client fixes passed, including exact report targets, first-page rating counts and Template card pagination. 54,524,325 tokens through 2026-12-20T00:55:21.561Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-138",
+      "title": "MSC-138 — Run seven Template server languages and share the Java domains",
+      "body": "## Template and shared services\n\n- [x] Add Python, Node.js, ASP.NET Core and PHP to the existing Java, Go and Rust Template variants. Keep the application services and image locks separate for each runtime.\n- [x] Compare all seven Template variants on the monolith and KVM. Each new server passed 19 end-to-end cases, 27 gateway checks in each local development and production profile and 37 KVM checks.\n- [x] Share the Java account, chat and platform operations through Base. Keep backend policy and realtime behavior in the application. Check MongoDB startup, chat and profile access in both products.\n\nThe full product retains three server languages. The four additional implementations belong to Template.\n\n[Template languages](https://github.com/fssrepository/myscoutee-template/commit/8e748162379c5d1e69cea9ab6a3a49e8f5d05c50) · [Template follow-up](https://github.com/fssrepository/myscoutee-template/commit/9d6ed07567661ac00316eb5a5bb60c4aefdcc7a6) · [Base](https://github.com/fssrepository/myscoutee-base/commit/3685fa22db40463ddc88c01ce061cbf6bf5df193) · [Backend](https://github.com/fssrepository/myscoutee-backend/commit/3984156bac1744e26146fc5a077a48b288117810) · [Seven-language comparison](https://github.com/fssrepository/myscoutee-backend/blob/107a1f6165bec070c2d5d4215eba3bf01120bdb0/guides/development/reference/server-performance-1.6.0.md#msc-138-template-server-comparison)\n\n## Measured effort\n\n**448,537,582 tokens** across 2 retained Codex sessions and 2,751 unique responses through `2026-12-20T10:31:50.000Z`. The measured intervals cover **9.280877 active hours** and **9.174482 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$249.86** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nLanguage selection, four additional Template implementations, seven-language measurements and shared Java follow-up. Concurrent MSC-134 time stays with that task. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 178,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/178",
+        "node_id": "I_kwDOU1_9-s8AAAABrGnqPg"
+      },
+      "values": {
+        "Task ID": "MSC-138",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-19",
+        "Finished": "2026-12-20",
+        "Tokens M": 448.537582,
+        "API equiv USD": 249.86,
+        "Active h": 9.280877,
+        "Allocated h": 9.174482,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "Template added Python, Node.js, ASP.NET Core and PHP. Each passed 19 E2E cases, 27 gateway checks per local profile and 37 KVM checks. 448,537,582 tokens through 2026-12-20T10:31:50.000Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-139",
+      "title": "MSC-139 — Share Angular and mobile builds through Base and select Go by default",
+      "body": "## Shared frontend and deployment\n\n- [x] Move the 115 selected shared paths into Base, review component rendering and test live list changes. Keep application branding and product-specific behavior in each consumer.\n- [x] Use the shared web and native build steps. Keep the backend frontend pinned and the Template frontend embedded. Verify the Base matrix, application and Template web and Android builds, Chrome and the physical device.\n- [x] Select a single server per build with Go as the default. Check service routing, Dating Lite, membership, chat counters and retry behavior. Repeat the three-server performance comparison.\n- [x] Keep Angular as the release frontend. Offer the React invitation example in Template. The full React port was cancelled.\n\nThe iOS checks covered the web bundle and tests. Native iOS compilation was outside this run.\n\n[Verification record](https://github.com/fssrepository/myscoutee-backend/blob/ba2503de032f40346ed01a25fc1b1ca87862c926/guides/development/frontend-sharing.md) · [Base](https://github.com/fssrepository/myscoutee-base/commit/86aaba42c023f7ab5a3199a67c07dbdab2a999d7) · [Components](https://github.com/fssrepository/myscoutee-components/commit/c06cb5599992d6f13ed6d6b06a5ece74686fd7c9) · [Template](https://github.com/fssrepository/myscoutee-template/commit/f4737b1db77aa613f7415a23c6ed0eebb5088849) · [CI](https://github.com/fssrepository/myscoutee-ci/commit/401786c09083828366c9aec7f9c77a592e8edebf) · [Benchmark rerun](https://github.com/fssrepository/myscoutee-backend/blob/ba2503de032f40346ed01a25fc1b1ca87862c926/guides/development/reference/server-performance-1.6.0.md#msc-139-full-product-rerun)\n\n## Measured effort\n\n**943,439,986 tokens** across 4 retained Codex sessions and 6,579 unique responses through `2026-12-22T03:39:28.306Z`. The measured intervals cover **19.858204 active hours** and **19.780898 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$547.08** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nFrontend and mobile planning, Base and Components extraction, server checks, full-product benchmark rerun, build matrices, Go default, device checks and pre-release consolidation. Concurrent planning time is deducted. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 179,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/179",
+        "node_id": "I_kwDOU1_9-s8AAAABrGnuOw"
+      },
+      "values": {
+        "Task ID": "MSC-139",
+        "Status": "Done",
+        "Workstream": "Product",
+        "Started": "2026-12-19",
+        "Finished": "2026-12-22",
+        "Tokens M": 943.439986,
+        "API equiv USD": 547.08,
+        "Active h": 19.858204,
+        "Allocated h": 19.780898,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "Shared 115 selected paths, checked the Base and frontend builds and verified Go Dating Lite. Template includes an optional React example. 943,439,986 tokens through 2026-12-22T03:39:28.306Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-141",
+      "title": "MSC-141 — Release MyScoutee and Template 1.6.0 and verify the production upgrade",
+      "body": "## 1.6.0 delivery\n\n- [x] **141.01** Publish the versioned dependencies, Go server, Angular frontend, unsigned Android artifacts and signed update inventories. Verify the external and embedded builds and the VMware upgrade.\n- [x] **141.02** Back up Netcup and migrate the two databases. The Go API and Angular frontend passed 14 public checks. All nine containers were healthy and seven remained unchanged.\n- [x] **141.03** Verify Android build 8 on a physical phone. The locally signed copy replaced build 7 in place. All 298 bundled web files matched the Angular release. Native Firebase sign-in and push delivery were outside this check.\n- [ ] **141.04** The owner signs the mobile release manually and uploads it to Google Play.\n\nAll 116 new Go cases passed normally and with the race detector. They cover payments and membership in Server, session and privacy rules in Base, and showcase cards in Template. The GitHub APK remains unsigned.\n\n[Release checks](https://github.com/fssrepository/myscoutee-backend/blob/130c6e31f87cc3dd37eb3048470ddf14110ac70f/guides/development/releases/v1.6.0.md) · [Backend](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.0) · [Template](https://github.com/fssrepository/myscoutee-template/releases/tag/v1.6.0) · [Frontend](https://github.com/fssrepository/myscoutee-frontend/releases/tag/v1.6.0) · [Server](https://github.com/fssrepository/myscoutee-server/releases/tag/v1.6.0) · [Open item](https://github.com/fssrepository/myscoutee-backend/blob/130c6e31f87cc3dd37eb3048470ddf14110ac70f/guides/development/TODO.md)\n\n## Measured effort\n\n**75,416,107 tokens** across 1 retained Codex session and 517 unique responses through `2026-12-22T12:25:28.213Z`. The measured intervals cover **1.490561 active hours** and **1.490561 allocated hours**. The estimated [Standard API equivalent](https://developers.openai.com/api/docs/pricing) is **$42.11** using the 17 December rates for GPT-6.3 Astra with xhigh reasoning.\n\nGo tests, CI and registry fixes, VMware, 1.6.0 releases, Netcup and Android build 8. The manual Google Play publication remains outstanding. This is a measurement checkpoint. Shared effort counts once across the MyScoutee and Template boards. See the [measurement method](https://github.com/fssrepository/myscoutee-roadmap/blob/master/guides/statistics/myscoutee/METHOD.md#msc-133-to-msc-142) for the allocation rules.",
+      "state": "OPEN",
+      "state_reason": null,
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 181,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/181",
+        "node_id": "I_kwDOU1_9-s8AAAABrGn3oQ"
+      },
+      "values": {
+        "Task ID": "MSC-141",
+        "Status": "In Progress",
+        "Workstream": "QA and release",
+        "Started": "2026-12-22",
+        "Tokens M": 75.416107,
+        "API equiv USD": 42.11,
+        "Active h": 1.490561,
+        "Allocated h": 1.490561,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "1.6.0 shipped. All 116 new Go cases passed. Netcup passed 14 checks and Android build 8 replaced build 7. Manual Play publication remains open. 75,416,107 tokens through 2026-12-22T12:25:28.213Z. Shared effort counted once."
+      }
+    },
+    {
+      "task_id": "MSC-142",
+      "title": "MSC-142 — Restore workspace images, share landing content and deliver the 1.6.1 upgrade",
+      "body": "## MyScoutee 1.6.1\n\n- [x] Restore access to saved workspace images and verify membership and ownership.\n- [x] Share four new Dating covers across landing layouts and article views. Use the existing Mongo, MinIO and IndexedDB paths for localized content.\n- [x] Retain the v1 Privacy and Terms IDs and supply the contact through deployment configuration.\n- [x] Verify Firebase startup with the deployment schema and check production and demo migrations from 1.6.0.\n- [x] Package the web client, Android APK and App Bundle (build 1) from the same revision.\n- [x] Share the partial update workflow, MinIO base image and configuration checks with Template. Its published version remains 1.6.0.\n\n[Release notes](https://github.com/fssrepository/myscoutee-backend/blob/v1.6.1/guides/development/releases/v1.6.1.md) · [Google Play checklist](https://github.com/fssrepository/myscoutee-backend/blob/v1.6.1/guides/development/TODO-google-play.md) · [Separate Play publication](https://github.com/fssrepository/myscoutee-roadmap/issues/181)\n\n## Measured effort\n\nThe recorded windows through 2026-12-23T04:40:50.009Z cover 1,397 responses, 203,821,321 tokens, 4.394845 allocated hours and $113.65 estimated Standard API equivalent. Later work falls outside this cutoff. Shared Template work counts once.",
+      "state": "CLOSED",
+      "state_reason": "completed",
+      "issue": {
+        "repository": "fssrepository/myscoutee-roadmap",
+        "number": 182,
+        "url": "https://github.com/fssrepository/myscoutee-roadmap/issues/182",
+        "node_id": "I_kwDOU1_9-s8AAAABrGn5Zg"
+      },
+      "values": {
+        "Task ID": "MSC-142",
+        "Status": "Done",
+        "Workstream": "Application and release",
+        "Started": "2026-12-22",
+        "Finished": "2026-12-23",
+        "Tokens M": 203.821321,
+        "API equiv USD": 113.65,
+        "Active h": 4.394845,
+        "Allocated h": 4.394845,
+        "Models": "gpt-6.3-astra",
+        "Reasoning": "xhigh",
+        "Evidence": "Shared covers, localized v1 policies, Firebase startup and Android build 1. 203,821,321 recorded tokens through 2026-12-23T04:40:50.009Z. Shared effort counted once."
       }
     }
   ]

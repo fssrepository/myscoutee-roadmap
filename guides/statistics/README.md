@@ -1,18 +1,20 @@
 # Delivery history and project backups
 
-[MSC-131](https://github.com/fssrepository/myscoutee-roadmap/issues/171) (1.5.1) and [MSC-132](https://github.com/fssrepository/myscoutee-roadmap/issues/172) (1.5.2) are **Done**. The Java baseline includes the server submodules, three startup profiles, KVM builds and signed partial updates. [MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173) (1.6.0) is **Todo** for Go and Rust.
+[MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) combines workspace image access, the shared article covers, consent, Firebase startup and Android build 1 in [1.6.1](https://github.com/fssrepository/myscoutee-backend/releases/tag/v1.6.1).
 
-MSC-130 is closed: the 2FA and identity laboratory, supporting technology labs, integration guides and repository cleanup. **506,533,141 tokens**, **8.113536 active / allocated hours**, **4,624 unique responses**, **$136.26 estimated Standard API equivalent**, through `2026-10-28T04:07:42Z`. This is task allocation, separate from account usage. The subsequent Git and roadmap closeout is outside the measurement cutoff.
+[MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) · **203,821,321 recorded tokens** · **4.395 allocated h** · **$113.65 estimated Standard API equivalent**
+
+1.6.0 shipped for both products. [MSC-141](https://github.com/fssrepository/myscoutee-roadmap/issues/181) remains open for manual Google Play publication.
 
 | Project | Tracked tasks | Tasks with measurements | Tokens (M), estimated | Allocated activity (h) | API equivalent (USD), estimated |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [MyScoutee](https://github.com/users/fssrepository/projects/2) | 131 | 130 | 44,916.434318 | 1,170.422 | $33,696.34 |
+| [MyScoutee](https://github.com/users/fssrepository/projects/2) | 140 | 140 | 49,051.120823 | 1,261.275 | $36,036.85 |
 | [MyScoutee Old](https://github.com/users/fssrepository/projects/3) | 6 | 6 | 3.4 | 0.2 AI; manual unknown | $5.43 |
 | [E-Kozig](https://github.com/users/fssrepository/projects/4) | 16 | 16 | 464.348015 | 9.602 | $262.23 |
 | [Millennium Math Problems](https://github.com/users/fssrepository/projects/5) | 19 | 19 | 1,300.786118 | 44.254 | $748.75 |
 | [AI Pilot](https://github.com/users/fssrepository/projects/7) | 1 | 1 | 55.517627 | 0.223 incremental | $78.50 |
 
-**Current recorded task allocation: 46,740,514,181 tokens.** Other Projects retain their existing measurement boundaries. Latest checkpoints are counted once by stable task ID; the Template Project is another view of shared tasks, not additional allocation. AI Pilot and the EKO-16 follow-up tokens come from separate response IDs. Their concurrent 25.22-second interval stays allocated to AIP-1. Activity includes tool/network waits and is not human labor. Account and task usage overlap; API equivalents are estimates, not invoices.
+**Current recorded task allocation: 50,875,200,686 tokens.** Other Projects retain their existing measurement boundaries. Latest checkpoints are counted once by stable task ID; the Template Project is another view of shared tasks, not additional allocation. AI Pilot and the EKO-16 follow-up tokens come from separate response IDs. Their concurrent 25.22-second interval stays allocated to AIP-1. Activity includes tool/network waits and is not human labor. Account and task usage overlap; API equivalents are estimates, not invoices.
 
 <details>
 <summary>Preserved October 1 reconstruction</summary>
@@ -49,13 +51,21 @@ The original reconstruction covered 11 source repositories and 226 consolidated 
 | [MSC-130](https://github.com/fssrepository/myscoutee-roadmap/issues/170) | 506.533141 | 8.114 | 8.114 | $136.26 |
 | [MSC-131](https://github.com/fssrepository/myscoutee-roadmap/issues/171) | 695.594262 | 22.347 | 22.347 | $214.63 |
 | [MSC-132](https://github.com/fssrepository/myscoutee-roadmap/issues/172) | 148.731249 | 2.917 | 2.917 | $78.41 |
+| [MSC-133](https://github.com/fssrepository/myscoutee-roadmap/issues/173) | 1,624.458626 | 40.403 | 40.403 | $944.44 |
+| [MSC-134](https://github.com/fssrepository/myscoutee-roadmap/issues/174) | 333.357726 | 6.478 | 6.478 | $177.46 |
+| [MSC-135](https://github.com/fssrepository/myscoutee-roadmap/issues/175) | 98.297448 | 1.632 | 1.632 | $50.88 |
+| [MSC-136](https://github.com/fssrepository/myscoutee-roadmap/issues/176) | 312.493842 | 5.669 | 5.669 | $162.22 |
+| [MSC-137](https://github.com/fssrepository/myscoutee-roadmap/issues/177) | 54.524325 | 0.983 | 0.983 | $26.83 |
+| [MSC-138](https://github.com/fssrepository/myscoutee-roadmap/issues/178) | 448.537582 | 9.281 | 9.174 | $249.86 |
+| [MSC-139](https://github.com/fssrepository/myscoutee-roadmap/issues/179) | 943.439986 | 19.858 | 19.781 | $547.08 |
+| [MSC-140](https://github.com/fssrepository/myscoutee-roadmap/issues/180) | 40.339542 | 0.930 | 0.848 | $25.98 |
+| [MSC-141](https://github.com/fssrepository/myscoutee-roadmap/issues/181) | 75.416107 | 1.491 | 1.491 | $42.11 |
+| [MSC-142](https://github.com/fssrepository/myscoutee-roadmap/issues/182) | 203.821321 | 4.395 | 4.395 | $113.65 |
 | [MATH-19](https://github.com/fssrepository/myscoutee-roadmap/issues/167) | 14.834641 | 0.823521 | 0.798249 | $21.07 |
 | [AIP-1](https://github.com/fssrepository/myscoutee-roadmap/issues/169) | 55.517627 | 3.297411 | 0.223150 | $78.50 |
 | [EKO-16](https://github.com/fssrepository/myscoutee-roadmap/issues/146), cumulative | 8.097985 | 0.247052 | 0.240047 | $4.61 |
 
-MATH-19 closes the Lean PNT verification with 75 theorems and 259 audited declarations. Its complete task measurement and method are in [the Math ledger](math/measurements.json) and [method](math/METHOD.md).
-
-Exact cutoffs, source windows, token components, models, intervals and frozen pricing are in [the canonical ledger](myscoutee/measurements.json) and [method](myscoutee/METHOD.md). Shared work is counted once. Historical calibration remains unchanged.
+The [ledger](myscoutee/measurements.json) and [method](myscoutee/METHOD.md) record source windows, model rates and overlap. Shared work counts once.
 
 ## Earlier release checkpoint
 
@@ -72,7 +82,7 @@ counted once; the historical allocation control and heatmap values through Septe
 
 ## Measured token activity
 
-Returned daily records through **October 26, 2026 (partial day)**, refreshed **October 26**:
+This account snapshot runs through 26 October 2026. December work appears in the task table above.
 
 | Measurement | Tokens |
 | --- | ---: |
@@ -99,7 +109,6 @@ Each source repository also has a `guides/statistics/` snapshot. Complete per-Pr
 
 ## Measurement method
 
-
 - Local active and archived `.codex` histories are the primary execution evidence. All 649 JSONL files were inventoried, including split conversations; the history database was checked for additional coverage. Local retained conversations start on July 22, while account daily records reach February 4.
 - Reuse the existing production audit method: unique response IDs when available; positive cumulative-counter differences for older records; unchanged counters contribute nothing; an initial partial counter or reset contributes only its recorded last response. Approval-review histories are not counted as extra user work. Cached input is inside input; reasoning output is inside output.
 - Reuse the frozen September 12 film/book audit without changing its 14 phase totals: **2.295 billion logged tokens**, including the separately identified product campaign. Its cutoff excludes that audit's own work. Those tokens are reserved before allocating other account activity, so they are not counted twice.
@@ -110,7 +119,6 @@ Each source repository also has a `guides/statistics/` snapshot. Complete per-Pr
 - USD estimates use [OpenAI's Standard API rates](https://developers.openai.com/api/docs/pricing), valued on 2026-10-01, for input, cached input, cache writes when observed, and output. Missing token mix is estimated from observed sessions. This standardized short-context comparison excludes Fast/Ultrafast, long-context and regional uplifts, subscription charging, infrastructure, and image/video/TTS-provider credits. It is not historical billing reconciliation.
 
 Model date sources: [GPT-5.3-Codex](https://openai.com/index/introducing-gpt-5-3-codex/), [GPT-5.4](https://openai.com/index/introducing-gpt-5-4/), [GPT-5.5](https://openai.com/index/introducing-gpt-5-5/), [GPT-5.6](https://openai.com/index/gpt-5-6/), [GPT-6 Astra](https://openai.com/index/safety-overview-gpt-6-astra/).
-
 
 - Five independent Projects separate MyScoutee, the manually developed legacy archive, e-kozig, mathematical research and AI Pilot. Shared account tokens are allocated once across all five; a Project total is never an additional account total. Historical legacy AI usage is unverified and left blank. The current AI-assisted Project-administration task is measured separately. A final shared maintenance-run measurement is apportioned by snapshot ownership; its overlap with MSC-108 is removed and its net allocation uses the unassigned account allowance, without exact daily billing reconciliation.
 - Mathematical experiments and videos do not establish a solution of the continuous Navier–Stokes problem. The claim withdrawal is a first-class task.
